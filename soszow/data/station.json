@@ -1,0 +1,82 @@
+{
+  "id": "soszow",
+  "name": "Soszów",
+  "title": "Soszów — mapa 3D tras",
+  "desc": "Interaktywna mapa 3D stacji narciarskiej Wisła Soszów Ski & Bike Arena w Wiśle-Jaworniku z prawdziwą rzeźbą terenu, lasem, wyciągami i usługami. Dotykasz trasy, wyciągu, kasy lub parkingu, widzisz stan dnia, pogodę, ceny karnetów i drogę z parkingu na trasę (także dwoma wyciągami), zjeżdżasz z wysokości oczu, przełączasz dzień, wieczór i noc. Inaczej: mapa tras 3D, plan stoku, 3D piste map.",
+  "home": { "tgt": [10, -150], "dir": [0.32, 0.95, -0.92], "dist": [2000, 3000] },
+  "links": { "skipass": "https://soszow.e-skipass.pl/", "cams": "https://wislaskiarena.pl/web-camera/", "site": "https://wislaskiarena.pl/" },
+  "svc": ["kasa", "pg", "hotel", "nova", "karczma", "schronisko", "lepiarzowka", "podjaworem", "baru", "cam1"],
+  "poiHash": { "pg": "parking", "hotel": "noclegi", "nova": "przedszkole-nova", "karczma": "karczma", "schronisko": "schronisko", "lepiarzowka": "lepiarzowka", "podjaworem": "pod-jaworem", "baru": "bar-u-moni", "cam1": "kamera" },
+  "liftKind": {
+    "H1": { "pl": "Orczyk dwuosobowy", "ua": "Бугель на двох", "en": "T-bar (2 people)" },
+    "H3": { "pl": "Wyciąg linowy", "ua": "Мотузковий підйомник", "en": "Rope tow" }
+  },
+  "diffName": { "5": { "pl": "czerwono-niebieska", "ua": "червоно-синя", "en": "red–blue" } },
+  "endName": { "4": { "pl": "meta na trasie 3", "ua": "фініш на трасі 3", "en": "finish on piste 3" }, "6": { "pl": "meta przy górnej stacji H0", "ua": "фініш біля верхньої станції H0", "en": "finish at the H0 top station" } },
+  "pisteName": { "n": { "pl": "Ośla łączka „Nova”", "ua": "Дитячий схил «Nova»", "en": "Nursery slope “Nova”" } },
+  "i18n": {
+    "pl": {
+      "sub": "Wisła-Jawornik · Beskid Śląski", "where": "Soszów · Wisła",
+      "nightL": "Wieczorem świeci trasa 1 · jazda 17:00–21:00, w wybrane piątki do 23:00",
+      "stNote": "Stan tras i wyciągów: strona stacji wislaskiarena.pl. Pogoda: prognoza Open-Meteo dla wysokości stacji (model, nie pomiar na stoku).",
+      "priceT": "Karnety · cennik 2025/2026",
+      "prices": [["2 godziny", 105, 90], ["Poranny 8:00–10:30", 105, 90], ["4 godziny", 115, 100], ["6 godzin", 135, 110], ["Wieczorny 17–21", 110, 95], ["Nocny, wybrane piątki 17–23", 120, 105], ["Cały dzień (Wiślański Skipass)", 170, 145], ["1 wjazd koleją H0", 20, 20], ["Turystyczny: wjazd i zjazd", 45, 40]],
+      "priceNote": "Ulgowy: dzieci i młodzież do 15 lat, seniorzy 65+, grupy od 15 osób (Wiślański Skipass: dzieci do 12 lat). Dzieci do 4 lat lub do 120 cm gratis z opiekunem. Kaucja za kartę 10 zł.",
+      "src": "Rzeźba terenu i las: GUGiK, numeryczny model terenu i pokrycia terenu (siatka 1 m); po czeskiej stronie granicy AWS Terrain Tiles. Trasy, wyciągi, budynki i miejsca: © OpenStreetMap contributors (ODbL). Długości tras i wyciągów, cennik, kamera i stan tras: strona stacji wislaskiarena.pl; przewyższenia i przepustowość wyciągów: mapa tras stacji. Nachylenia policzone z modelu terenu. Miejsca kasy i parkingu orientacyjne. Wersja demonstracyjna.",
+      "poi": {
+        "kasa": { "n": "Kasa biletowa", "k": "Bilety i karnety", "w": "Przy dolnej stacji kolei H0 (miejsce orientacyjne)", "rows": [["Karnet poranny", "od 8:00"], ["Jazda wieczorna", "17:00–21:00"], ["Biuro", "+48 33 474 23 95", "+48334742395"]] },
+        "pg": { "n": "Parking przy dolnej stacji", "k": "Parking · bezpłatny", "w": "ok. 600 miejsc, przy dolnej stacji kolei (miejsce orientacyjne)", "rows": [["Adres", "ul. Cieślarów 30, Wisła"], ["Dojazd", "1 km przed centrum Wisły w prawo, w dolinę Jawornik"]] },
+        "hotel": { "n": "Noclegi na stacji", "k": "Pokoje i chatki góralskie", "w": "Budynek główny przy dolnej stacji kolei", "rows": [] },
+        "nova": { "n": "Przedszkole narciarskie „Nova”", "k": "Nauka jazdy dla dzieci", "w": "Przy wyciągu H3, obok górnej stacji kolei", "rows": [] },
+        "karczma": { "n": "Karczma Na Polanie", "k": "Gastronomia", "w": "Przy górnej stacji kolei H0", "rows": [] },
+        "schronisko": { "n": "Schronisko „Soszów”", "k": "Schronisko · jedzenie i noclegi", "w": "Przy wyciągu H1, ok. 790 m n.p.m.", "rows": [] },
+        "lepiarzowka": { "n": "Restauracja Lepiarzówka", "k": "Gastronomia", "w": "Pod szczytem, przy górnej stacji wyciągu H4", "rows": [] },
+        "podjaworem": { "n": "Agroturystyka „Pod Jaworem”", "k": "Noclegi · gastronomia", "w": "Przy trasie 3", "rows": [] },
+        "baru": { "n": "Bar u Moni", "k": "Gastronomia", "w": "Przy trasach 1 i 5", "rows": [] },
+        "cam1": { "n": "Kamera: górna stacja kolei", "k": "Kamera na żywo", "w": "Widok z rejonu górnej stacji kolei H0", "rows": [] }
+      }
+    },
+    "ua": {
+      "sub": "Вісла-Яворник · Сілезькі Бескиди", "where": "Сошув · Вісла",
+      "nightL": "Увечері освітлена траса 1 · катання 17:00–21:00, у деякі п’ятниці до 23:00",
+      "stNote": "Стан трас і підйомників: сайт станції wislaskiarena.pl. Погода: прогноз Open-Meteo для висоти станції (модель, не вимірювання на схилі).",
+      "priceT": "Абонементи · ціни 2025/2026",
+      "prices": [["2 години", 105, 90], ["Ранковий 8:00–10:30", 105, 90], ["4 години", 115, 100], ["6 годин", 135, 110], ["Вечірній 17–21", 110, 95], ["Нічний, деякі п’ятниці 17–23", 120, 105], ["Увесь день (Wiślański Skipass)", 170, 145], ["1 підйом H0", 20, 20], ["Туристичний: вгору й униз", 45, 40]],
+      "priceNote": "Пільговий: діти й школярі до 15 років, люди 65+, групи від 15 осіб (Wiślański Skipass: діти до 12 років). Діти до 4 років або до 120 см безкоштовно з дорослим. Застава за картку 10 zł.",
+      "src": "Рельєф і ліс: GUGiK, цифрова модель рельєфу та поверхні (сітка 1 м); по чеський бік кордону — AWS Terrain Tiles. Траси, підйомники, будинки й місця: © OpenStreetMap contributors (ODbL). Довжини трас і підйомників, ціни, камера й стан трас: сайт станції wislaskiarena.pl; перепад і пропускна здатність підйомників: мапа трас станції. Крутизна порахована з моделі рельєфу. Місця каси й паркінгу орієнтовні. Демоверсія.",
+      "poi": {
+        "kasa": { "n": "Каса", "k": "Квитки й абонементи", "w": "Біля нижньої станції H0 (місце орієнтовне)", "rows": [["Ранковий абонемент", "з 8:00"], ["Вечірнє катання", "17:00–21:00"], ["Офіс", "+48 33 474 23 95", "+48334742395"]] },
+        "pg": { "n": "Паркінг біля нижньої станції", "k": "Паркінг · безкоштовний", "w": "близько 600 місць, біля нижньої станції (місце орієнтовне)", "rows": [["Адреса", "ul. Cieślarów 30, Wisła"], ["Доїзд", "за 1 км до центру Вісли праворуч, у долину Яворник"]] },
+        "hotel": { "n": "Житло на станції", "k": "Кімнати й гуральські хатки", "w": "Головний будинок біля нижньої станції", "rows": [] },
+        "nova": { "n": "Лижний садочок «Nova»", "k": "Навчання дітей", "w": "Біля підйомника H3, поруч із верхньою станцією", "rows": [] },
+        "karczma": { "n": "Karczma Na Polanie", "k": "Їжа", "w": "Біля верхньої станції H0", "rows": [] },
+        "schronisko": { "n": "Притулок «Soszów»", "k": "Притулок · їжа й ночівля", "w": "Біля підйомника H1, близько 790 м", "rows": [] },
+        "lepiarzowka": { "n": "Ресторан Lepiarzówka", "k": "Їжа", "w": "Під вершиною, біля верхньої станції H4", "rows": [] },
+        "podjaworem": { "n": "Агросадиба «Pod Jaworem»", "k": "Житло · їжа", "w": "Біля траси 3", "rows": [] },
+        "baru": { "n": "Bar u Moni", "k": "Їжа", "w": "Біля трас 1 і 5", "rows": [] },
+        "cam1": { "n": "Камера: верхня станція", "k": "Камера наживо", "w": "Вид з верхньої станції H0", "rows": [] }
+      }
+    },
+    "en": {
+      "sub": "Wisła-Jawornik · Silesian Beskids", "where": "Soszów · Wisła",
+      "nightL": "Piste 1 is lit in the evening · skiing 17:00–21:00, some Fridays until 23:00",
+      "stNote": "Piste and lift status: the station’s site wislaskiarena.pl. Weather: Open-Meteo forecast for the station’s altitude (a model, not a measurement on the slope).",
+      "priceT": "Passes · prices 2025/2026",
+      "prices": [["2 hours", 105, 90], ["Morning 8:00–10:30", 105, 90], ["4 hours", 115, 100], ["6 hours", 135, 110], ["Evening 17–21", 110, 95], ["Night, some Fridays 17–23", 120, 105], ["Full day (Wiślański Skipass)", 170, 145], ["1 ride on lift H0", 20, 20], ["Sightseeing: up and down", 45, 40]],
+      "priceNote": "Reduced: children and pupils under 15, seniors 65+, groups of 15+ (Wiślański Skipass: children under 12). Children under 4 or under 120 cm ride free with an adult. Card deposit 10 zł.",
+      "src": "Terrain and forest: GUGiK, digital terrain and surface models (1 m grid); AWS Terrain Tiles on the Czech side of the border. Pistes, lifts, buildings and places: © OpenStreetMap contributors (ODbL). Piste and lift lengths, prices, camera and piste status: the station’s site wislaskiarena.pl; lift rise and capacity: the station’s piste map. Gradients computed from the terrain model. Ticket office and car park positions are approximate. Demo version.",
+      "poi": {
+        "kasa": { "n": "Ticket office", "k": "Tickets and passes", "w": "At the H0 base station (approximate)", "rows": [["Morning pass", "from 8:00"], ["Evening skiing", "17:00–21:00"], ["Office", "+48 33 474 23 95", "+48334742395"]] },
+        "pg": { "n": "Car park at the base", "k": "Parking · free", "w": "about 600 spaces, at the base station (approximate)", "rows": [["Address", "ul. Cieślarów 30, Wisła"], ["Access", "1 km before Wisła centre turn right into the Jawornik valley"]] },
+        "hotel": { "n": "Stay at the station", "k": "Rooms and mountain huts", "w": "Main building at the base station", "rows": [] },
+        "nova": { "n": "Ski kindergarten “Nova”", "k": "Lessons for children", "w": "By lift H3, next to the top station", "rows": [] },
+        "karczma": { "n": "Karczma Na Polanie", "k": "Food", "w": "At the H0 top station", "rows": [] },
+        "schronisko": { "n": "Mountain hut “Soszów”", "k": "Hut · food and beds", "w": "By lift H1, about 790 m", "rows": [] },
+        "lepiarzowka": { "n": "Lepiarzówka restaurant", "k": "Food", "w": "Below the summit, by the top of lift H4", "rows": [] },
+        "podjaworem": { "n": "Farm stay “Pod Jaworem”", "k": "Beds · food", "w": "By piste 3", "rows": [] },
+        "baru": { "n": "Bar u Moni", "k": "Food", "w": "By pistes 1 and 5", "rows": [] },
+        "cam1": { "n": "Camera: top station", "k": "Live camera", "w": "View from the H0 top station", "rows": [] }
+      }
+    }
+  }
+}

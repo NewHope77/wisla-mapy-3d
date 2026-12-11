@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cieńków — projekt nowej strony z mapą 3D">
+<meta property="og:description" content="Projekt demonstracyjny nowej strony stacji Cieńków: warunki, trasy, cennik, szkoły i mapa 3D w środku.">
+<meta property="og:url" content="https://newhope77.github.io/wisla-mapy-3d/strona-cienkow/">
+<meta property="og:image" content="https://newhope77.github.io/wisla-mapy-3d/og-strona.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cieńków — stacja narciarska w Wiśle · trasy, warunki, mapa 3D</title>
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Stacja Narciarska Cieńków w Wiśle-Malince: kolej krzesełkowa 4-os., 8 tras, jazda wieczorna do 21:00, przedszkole narciarskie. Warunki na dziś, cennik i interaktywna mapa 3D tras.">
+  <meta name="theme-color" content="#06203f">
+  <script>document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-wide-1500.webp" imagesrcset="assets/img/hero-wide-900.webp 900w, assets/img/hero-wide-1500.webp 1500w, assets/img/hero-wide-2400.webp 2400w" imagesizes="100vw" media="(min-width: 761px)">
+  <link rel="stylesheet" href="assets/css/style.css?v=1796983676">
+</head>
+<body>
+<div style="background:#0b2a4f;color:#cfe3ff;font:600 13px/1.4 Manrope,system-ui,sans-serif;text-align:center;padding:8px 14px">Projekt demonstracyjny — to nie jest oficjalna strona stacji. Aktualne informacje: <a href="https://cienkownarty.pl/" style="color:#fff">cienkownarty.pl</a></div>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="topbar"><div class="container topbar__inner">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>W sezonie codziennie 8:00–21:00</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>Jazda wieczorna 17:00–21:00</span>
+  <a href="tel:+48801006001"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>801 006 001 <small>(infolinia 8:00–16:00)</small></a>
+</div></div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="#top" aria-label="Cieńków — stacja narciarska, początek strony"><img src="assets/brand/logo.png" width="473" height="99" alt="Cieńków — Stacja Narciarska"></a>
+    <nav class="nav" aria-label="Menu główne">
+      <a href="#warunki">Warunki</a><a href="#mapa">Mapa 3D</a><a href="#trasy">Trasy</a><a href="#cennik">Cennik</a><a href="#dzieci">Dzieci i szkoły</a><a href="#dojazd">Dojazd</a>
+    </nav>
+    <div class="header__actions">
+      <span class="hstatus" data-status-chip><i></i><span>Warunki</span></span>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Przełącz motyw jasny/ciemny"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="btn btn--accent btn--sm hide-sm" href="https://cienkow.e-skipass.pl/" target="_blank" rel="noopener">Kup karnet <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <button class="icon-btn burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span class="lines"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="drawer__bg" data-drawer-close></div>
+  <div class="drawer__panel" role="dialog" aria-label="Menu">
+    <div class="drawer__top"><img src="assets/brand/logo.png" width="473" height="99" alt="Cieńków"><button class="icon-btn" type="button" data-drawer-close aria-label="Zamknij menu">✕</button></div>
+    <a href="#warunki" data-drawer-close>Warunki na dziś</a><a href="#mapa" data-drawer-close>Mapa 3D</a><a href="#trasy" data-drawer-close>Trasy i wyciągi</a><a href="#cennik" data-drawer-close>Cennik</a><a href="#dzieci" data-drawer-close>Dzieci i szkoły</a><a href="#jedzenie" data-drawer-close>Jedzenie i nocleg</a><a href="#kamery" data-drawer-close>Kamery</a><a href="#dojazd" data-drawer-close>Dojazd i kontakt</a>
+    <a class="btn btn--accent btn--block" href="https://cienkow.e-skipass.pl/" target="_blank" rel="noopener">Kup karnet online <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+  </div>
+</div>
+
+<main id="main">
+<section class="hero" id="top">
+  <picture class="hero__bg">
+    <source media="(max-width: 760px)" srcset="assets/img/hero-tall-760.webp 760w, assets/img/hero-tall-1100.webp 1100w, assets/img/hero-tall-1520.webp 1520w" sizes="100vw">
+    <img src="assets/img/hero-wide-1500.webp" srcset="assets/img/hero-wide-900.webp 900w, assets/img/hero-wide-1500.webp 1500w, assets/img/hero-wide-2400.webp 2400w" sizes="100vw" width="2400" height="1333" alt="Stok Cieńkowa w 3D: trasy 1–5, kolej krzesełkowa i dolna stacja" fetchpriority="high">
+  </picture>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <span class="eyebrow eyebrow--glass" data-anim style="--d:.05s">Wisła-Malinka · Beskid Śląski</span>
+      <h1 data-anim style="--d:.15s">Narty w Wiśle <span class="hl">od rana do 21:00</span></h1>
+      <p class="hero__lead" data-anim style="--d:.28s">Kolej krzesełkowa, osiem ratrakowanych tras, przedszkole narciarskie i parkingi tuż przy wyciągu. Obejrzyj stok w 3D, zanim przyjedziesz.</p>
+      <div class="hero__cta" data-anim style="--d:.4s">
+        <a class="btn btn--accent btn--lg" href="#mapa" data-map=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>Otwórz mapę 3D</a>
+        <a class="btn btn--ghost btn--lg" href="https://cienkow.e-skipass.pl/" target="_blank" rel="noopener">Kup karnet online <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="hero__stats" data-anim style="--d:.52s">
+        <div><b data-count="8">8</b><span>tras</span></div>
+        <div><b data-count="6">6</b><span>wyciągów</span></div>
+        <div><b data-count="1000" data-suffix=" m">1000 m</b><span>kolej krzesełkowa</span></div>
+        <div><b data-count="2200">2200</b><span>osób na godzinę</span></div>
+      </div>
+    </div>
+    <aside class="live" data-anim style="--d:.6s" aria-label="Warunki na dziś">
+      <div class="live__ring" aria-hidden="true"></div>
+      <div class="live__card">
+        <div class="live__head"><span class="dot" data-live-dot></span><b data-live-title>Warunki na dziś</b></div>
+        <div class="live__temp"><span data-live-temp>—</span><small data-live-where>szczyt 720 m</small></div>
+        <ul class="live__rows">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg><span>Pokrywa śnieżna</span><b data-live-snow>—</b></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg><span>Wiatr</span><b data-live-wind>—</b></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></svg><span>Otwarte trasy</span><b data-live-open>—</b></li>
+        </ul>
+        <a class="live__more" href="#warunki">Szczegóły i prognoza <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="chip chip--a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><div><b>7 z 8 tras</b>oświetlonych wieczorem</div></div>
+      <div class="chip chip--b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><div><b>do 200 m</b>z parkingu do wyciągu</div></div>
+    </aside>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Kolej krzesełkowa 4-osobowa</span><span>8 tras</span><span>Jazda do 21:00</span><span>Przedszkole narciarskie</span><span>Parkingi do 200 m od wyciągu</span><span>WiSpass</span><span>Kamery na żywo</span><span>Mapa 3D tras</span><span>Kolej krzesełkowa 4-osobowa</span><span>8 tras</span><span>Jazda do 21:00</span><span>Przedszkole narciarskie</span><span>Parkingi do 200 m od wyciągu</span><span>WiSpass</span><span>Kamery na żywo</span><span>Mapa 3D tras</span></div></div>
+
+<section class="section section--alt" id="warunki">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <div><span class="eyebrow">Warunki na dziś</span><h2 data-w-title>Stan stacji</h2>
+      <p data-w-sub>Godziny otwarcia, trasy, śnieg i pogoda w jednym miejscu.</p></div>
+      <a class="btn btn--outline" href="https://www.cienkownarty.pl/zima/kamery-on-line,3.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg>Kamery na żywo <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+    </div>
+    <div class="wx" data-reveal>
+      <div class="wx__days" data-w-days></div>
+      <div class="wx__tiles">
+        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg><b data-w-top>—</b><span>szczyt · 720 m</span></div>
+        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg><b data-w-base>—</b><span>dolna stacja · 525 m</span></div>
+        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg><b data-w-wind>—</b><span data-w-gust>wiatr</span></div>
+        <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg><b data-w-snow>—</b><span>pokrywa śnieżna (model)</span></div>
+      </div>
+      <div class="wx__fc" data-w-fc></div>
+      <div class="wx__lists">
+        <div><h3>Trasy</h3><div class="chips" data-w-runs></div></div>
+        <div><h3>Wyciągi</h3><div class="chips" data-w-lifts></div></div>
+      </div>
+      <p class="wx__note" data-w-note>Stan tras i godziny otwarcia: strona stacji. Pogoda: prognoza Open-Meteo dla wysokości stacji (model, nie pomiar na stoku).</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark section--map" id="mapa">
+  <div class="container">
+    <div class="map__grid">
+      <div class="map__copy" data-reveal>
+        <span class="eyebrow">Interaktywna mapa 3D</span>
+        <h2>Obróć stok palcem. Zjedź trasą, zanim tu przyjedziesz.</h2>
+        <p>Prawdziwy model terenu z pomiarów GUGiK, każdy z 24 tysięcy drzew, wyciągi z ruchomymi krzesełkami. Działa w przeglądarce telefonu, bez instalacji.</p>
+        <ul class="feats">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg><div><b>Warunki na dziś</b>otwarte trasy, śnieg i pogoda na szczycie</div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></svg><div><b>Jak dotrzeć</b>z parkingu przez kasę do startu trasy, z czasem przejścia</div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8M12 13c0-4 3-7 8-7 0 4-3 7-8 7zM12 13C12 9.5 9.5 7 5 7c0 3.5 2.5 6 7 6z"/></svg><div><b>Dla początkujących</b>jedno kliknięcie zostawia tylko łatwe trasy i wyciągi</div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><div><b>Przejazd w 3D</b>zjazd na wysokości oczu z prędkością i nachyleniem</div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><div><b>Wieczorem</b>oświetlone trasy, światła w oknach, padający śnieg</div></li>
+        </ul>
+      </div>
+      <div class="map__frame" data-reveal style="--d:.1s">
+        <div class="map__stage" data-map-stage>
+          <div class="map__top"><button type="button" class="map__back" data-map-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Wróć do strony</button><span>Cieńków · mapa 3D</span></div>
+          <img class="map__poster" src="assets/img/map-poster-1000.webp" srcset="assets/img/map-poster-640.webp 640w, assets/img/map-poster-1000.webp 1000w, assets/img/map-poster-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 60vw" width="1600" height="1000" alt="Podgląd mapy 3D stacji Cieńków" loading="lazy">
+          <button class="map__play" type="button" data-map-start aria-label="Uruchom mapę 3D"><span class="map__ring" aria-hidden="true"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg><b>Uruchom mapę 3D</b><small>ok. 5 MB · działa na telefonie</small></button>
+        </div>
+        <div class="map__bar">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>Model: GUGiK NMT 1 m · © OpenStreetMap</span>
+          <button type="button" data-map-full><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Pełny ekran</button>
+        </div>
+      </div>
+    </div>
+    <div class="ride" data-reveal>
+      <img class="ride__img" src="assets/img/ride-1000.webp" srcset="assets/img/ride-640.webp 640w, assets/img/ride-1000.webp 1000w, assets/img/ride-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 50vw" width="1600" height="1143" alt="Widok z trasy 1 podczas przejazdu w 3D" loading="lazy">
+      <div class="ride__copy">
+        <span class="eyebrow">Przejazd w 3D</span>
+        <h3>Zobacz trasę 1 z wysokości oczu: 1050 metrów, do 42% nachylenia.</h3>
+        <a class="btn btn--accent" href="#mapa" data-map="trasa-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Zjedź trasą 1</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="trasy">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <div><span class="eyebrow">Trasy narciarskie</span><h2>Osiem tras: od ośli łączki do czerwonej 1050 m</h2>
+      <p>Wszystkie naśnieżane i ratrakowane. Przewyższenie i nachylenie policzone z modelu terenu.</p></div>
+      <div class="filters" role="group" aria-label="Filtruj trasy">
+        <button type="button" aria-pressed="true" data-filter="all">Wszystkie</button>
+        <button type="button" aria-pressed="false" data-filter="easy">Łatwe</button>
+        <button type="button" aria-pressed="false" data-filter="hard">Trudne</button>
+        <button type="button" aria-pressed="false" data-filter="kids">Dla dzieci</button>
+        <button type="button" aria-pressed="false" data-filter="lit">Oświetlone</button>
+      </div>
+    </div>
+    <div class="pistes">
+      <article class="piste piste--red" data-cat="hard lit" data-reveal style="--d:0.00s">
+        <header class="piste__top">
+          <span class="pnum pnum--red">1</span>
+          <div><h3>Trasa 1</h3><small>trudna</small></div>
+          <span class="piste__st" data-piste="1"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0362c" stop-opacity=".34"/><stop offset="1" stop-color="#e0362c" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L3.1,6.3 L5.9,6.3 L9.0,6.8 L12.2,7.7 L15.3,8.6 L18.1,9.7 L21.2,10.6 L24.3,11.4 L27.1,12.2 L30.2,13.2 L33.4,14.2 L36.5,15.2 L39.3,16.3 L42.4,17.3 L45.5,18.5 L48.6,19.7 L51.5,21.0 L54.6,22.3 L57.7,23.3 L60.5,24.2 L63.6,24.9 L66.7,25.6 L69.9,26.1 L72.7,26.5 L75.8,26.9 L78.9,27.3 L81.7,27.7 L84.8,28.1 L87.9,28.4 L91.1,28.7 L93.9,29.1 L97.0,29.4 L100.1,29.7 L102.9,30.0 L106.0,30.3 L109.1,30.6 L112.3,30.8 L115.1,31.1 L118.2,31.3 L121.3,31.6 L124.4,31.9 L127.2,32.2 L130.4,32.5 L133.5,32.8 L136.3,33.2 L139.4,33.6 L142.5,34.1 L145.6,34.6 L148.4,35.2 L151.6,35.8 L154.7,36.6 L157.5,37.3 L160.6,38.2 L163.7,39.1 L166.8,40.0 L169.6,40.9 L172.8,41.9 L175.9,42.9 L178.7,43.8 L181.8,44.9 L184.9,45.9 L188.0,46.7 L190.9,47.5 L194.0,48.3 L197.1,49.1 L200.2,49.8 L203.0,50.4 L206.1,51.0 L209.3,51.5 L212.1,51.9 L215.2,52.4 L218.3,53.0 L221.4,53.7 L224.2,54.3 L227.3,54.8 L230.5,55.3 L233.3,55.9 L236.4,56.5 L239.5,57.1 L242.6,57.7 L245.4,58.3 L248.5,58.9 L251.7,59.7 L254.5,60.2 L257.6,60.7 L260.7,61.3 L263.8,62.0 L266.6,62.6 L269.8,63.3 L272.9,64.0 L276.0,64.8 L278.8,65.6 L281.9,66.3 L285.0,67.0 L287.8,67.5 L291.0,67.7 L294.1,67.8 L297.2,67.9 L300.0,68.0 L300,74 L0,74 Z" fill="url(#g1)"/><path d="M0.0,6.0 L3.1,6.3 L5.9,6.3 L9.0,6.8 L12.2,7.7 L15.3,8.6 L18.1,9.7 L21.2,10.6 L24.3,11.4 L27.1,12.2 L30.2,13.2 L33.4,14.2 L36.5,15.2 L39.3,16.3 L42.4,17.3 L45.5,18.5 L48.6,19.7 L51.5,21.0 L54.6,22.3 L57.7,23.3 L60.5,24.2 L63.6,24.9 L66.7,25.6 L69.9,26.1 L72.7,26.5 L75.8,26.9 L78.9,27.3 L81.7,27.7 L84.8,28.1 L87.9,28.4 L91.1,28.7 L93.9,29.1 L97.0,29.4 L100.1,29.7 L102.9,30.0 L106.0,30.3 L109.1,30.6 L112.3,30.8 L115.1,31.1 L118.2,31.3 L121.3,31.6 L124.4,31.9 L127.2,32.2 L130.4,32.5 L133.5,32.8 L136.3,33.2 L139.4,33.6 L142.5,34.1 L145.6,34.6 L148.4,35.2 L151.6,35.8 L154.7,36.6 L157.5,37.3 L160.6,38.2 L163.7,39.1 L166.8,40.0 L169.6,40.9 L172.8,41.9 L175.9,42.9 L178.7,43.8 L181.8,44.9 L184.9,45.9 L188.0,46.7 L190.9,47.5 L194.0,48.3 L197.1,49.1 L200.2,49.8 L203.0,50.4 L206.1,51.0 L209.3,51.5 L212.1,51.9 L215.2,52.4 L218.3,53.0 L221.4,53.7 L224.2,54.3 L227.3,54.8 L230.5,55.3 L233.3,55.9 L236.4,56.5 L239.5,57.1 L242.6,57.7 L245.4,58.3 L248.5,58.9 L251.7,59.7 L254.5,60.2 L257.6,60.7 L260.7,61.3 L263.8,62.0 L266.6,62.6 L269.8,63.3 L272.9,64.0 L276.0,64.8 L278.8,65.6 L281.9,66.3 L285.0,67.0 L287.8,67.5 L291.0,67.7 L294.1,67.8 L297.2,67.9 L300.0,68.0" fill="none" stroke="#e0362c" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>1050&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>195&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>42&nbsp;%</dd></div>
+        </dl>
+        <p>Przebiega wzdłuż kolei linowej. Ostro w górnej części, wypłaszczenie i średnia końcówka.</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlona</span><a class="link-arrow" href="#mapa" data-map="trasa-1">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--red" data-cat="hard lit" data-reveal style="--d:0.06s">
+        <header class="piste__top">
+          <span class="pnum pnum--red">2</span>
+          <div><h3>Trasa 2</h3><small>trudna</small></div>
+          <span class="piste__st" data-piste="2"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0362c" stop-opacity=".34"/><stop offset="1" stop-color="#e0362c" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L3.2,6.2 L6.0,6.3 L9.2,6.3 L11.9,6.6 L15.1,7.1 L18.3,7.9 L21.1,8.9 L24.3,10.1 L27.5,11.2 L30.2,12.2 L33.4,13.3 L36.2,14.4 L39.4,15.5 L42.6,16.8 L45.3,17.9 L48.5,19.2 L51.3,20.6 L54.5,21.8 L57.7,23.0 L60.5,24.0 L63.7,24.8 L66.9,25.5 L69.6,26.4 L72.8,27.4 L75.6,28.3 L78.8,29.2 L82.0,30.0 L84.7,30.8 L87.9,31.4 L90.7,31.8 L93.9,32.0 L97.1,32.0 L99.8,32.0 L103.1,32.0 L106.3,32.3 L109.0,32.7 L112.2,33.2 L115.0,33.8 L118.2,34.4 L121.4,35.2 L124.1,36.1 L127.3,37.0 L130.1,37.9 L133.3,38.7 L136.5,39.6 L139.2,40.5 L142.4,41.5 L145.6,42.4 L148.4,43.2 L151.6,44.1 L154.4,44.7 L157.6,45.5 L160.8,46.0 L163.5,46.5 L166.7,46.7 L169.5,46.9 L172.7,47.3 L175.9,47.7 L178.6,48.2 L181.8,48.8 L185.0,49.4 L187.8,50.0 L191.0,50.6 L193.7,51.1 L196.9,51.5 L200.2,51.7 L202.9,52.2 L206.1,52.5 L208.9,52.9 L212.1,53.2 L215.3,53.4 L218.0,53.5 L221.2,53.7 L224.4,54.0 L227.2,54.2 L230.4,54.5 L233.1,54.6 L236.3,54.8 L239.5,54.9 L242.3,55.3 L245.5,55.7 L248.2,56.2 L251.5,56.8 L254.7,57.4 L257.4,58.1 L260.6,58.6 L263.8,59.1 L266.6,59.6 L269.8,60.3 L272.5,61.1 L275.7,62.0 L278.9,62.8 L281.7,63.7 L284.9,64.5 L287.6,65.3 L290.8,66.2 L294.0,67.0 L296.8,67.7 L300.0,68.0 L300,74 L0,74 Z" fill="url(#g2)"/><path d="M0.0,6.0 L3.2,6.2 L6.0,6.3 L9.2,6.3 L11.9,6.6 L15.1,7.1 L18.3,7.9 L21.1,8.9 L24.3,10.1 L27.5,11.2 L30.2,12.2 L33.4,13.3 L36.2,14.4 L39.4,15.5 L42.6,16.8 L45.3,17.9 L48.5,19.2 L51.3,20.6 L54.5,21.8 L57.7,23.0 L60.5,24.0 L63.7,24.8 L66.9,25.5 L69.6,26.4 L72.8,27.4 L75.6,28.3 L78.8,29.2 L82.0,30.0 L84.7,30.8 L87.9,31.4 L90.7,31.8 L93.9,32.0 L97.1,32.0 L99.8,32.0 L103.1,32.0 L106.3,32.3 L109.0,32.7 L112.2,33.2 L115.0,33.8 L118.2,34.4 L121.4,35.2 L124.1,36.1 L127.3,37.0 L130.1,37.9 L133.3,38.7 L136.5,39.6 L139.2,40.5 L142.4,41.5 L145.6,42.4 L148.4,43.2 L151.6,44.1 L154.4,44.7 L157.6,45.5 L160.8,46.0 L163.5,46.5 L166.7,46.7 L169.5,46.9 L172.7,47.3 L175.9,47.7 L178.6,48.2 L181.8,48.8 L185.0,49.4 L187.8,50.0 L191.0,50.6 L193.7,51.1 L196.9,51.5 L200.2,51.7 L202.9,52.2 L206.1,52.5 L208.9,52.9 L212.1,53.2 L215.3,53.4 L218.0,53.5 L221.2,53.7 L224.4,54.0 L227.2,54.2 L230.4,54.5 L233.1,54.6 L236.3,54.8 L239.5,54.9 L242.3,55.3 L245.5,55.7 L248.2,56.2 L251.5,56.8 L254.7,57.4 L257.4,58.1 L260.6,58.6 L263.8,59.1 L266.6,59.6 L269.8,60.3 L272.5,61.1 L275.7,62.0 L278.9,62.8 L281.7,63.7 L284.9,64.5 L287.6,65.3 L290.8,66.2 L294.0,67.0 L296.8,67.7 L300.0,68.0" fill="none" stroke="#e0362c" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>650&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>153&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>51&nbsp;%</dd></div>
+        </dl>
+        <p>Wymagająca w górnej części. Talerzykiem C wracamy na trasę 1.</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlony górny odcinek</span><a class="link-arrow" href="#mapa" data-map="trasa-2">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--blue" data-cat="easy lit" data-reveal style="--d:0.12s">
+        <header class="piste__top">
+          <span class="pnum pnum--blue">3</span>
+          <div><h3>Trasa 3</h3><small>łatwa</small></div>
+          <span class="piste__st" data-piste="3"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fd6" stop-opacity=".34"/><stop offset="1" stop-color="#1f6fd6" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L3.3,6.6 L5.7,7.5 L9.0,8.1 L12.2,8.7 L15.5,9.2 L17.9,9.9 L21.2,10.4 L24.5,11.3 L26.9,12.0 L30.2,12.8 L33.4,13.4 L36.7,14.2 L39.1,15.0 L42.4,15.8 L45.7,16.6 L48.1,17.2 L51.4,17.9 L54.6,18.5 L57.9,19.1 L60.3,19.6 L63.6,20.1 L66.8,20.6 L70.1,21.0 L72.6,21.4 L75.8,21.8 L79.1,22.1 L81.5,22.7 L84.8,23.3 L88.0,24.1 L91.3,24.8 L93.8,25.6 L97.0,26.2 L100.3,26.9 L102.7,27.6 L106.0,28.3 L109.2,28.9 L112.5,29.5 L114.9,30.2 L118.2,30.7 L121.5,31.3 L123.9,31.9 L127.2,32.4 L130.4,33.2 L133.7,34.0 L136.1,34.5 L139.4,35.1 L142.7,35.8 L145.1,36.5 L148.4,37.2 L151.6,38.0 L154.9,38.8 L157.3,39.6 L160.6,40.6 L163.9,41.3 L167.1,42.1 L169.6,43.0 L172.8,43.9 L176.1,44.6 L178.5,45.2 L181.8,45.8 L185.1,46.3 L188.3,47.0 L190.8,47.6 L194.0,48.3 L197.3,48.8 L199.7,49.5 L203.0,50.3 L206.2,51.1 L209.5,51.9 L212.0,52.6 L215.2,53.4 L218.5,54.2 L220.9,54.9 L224.2,55.7 L227.4,56.3 L230.7,57.0 L233.2,57.8 L236.4,58.7 L239.7,59.6 L242.1,60.4 L245.4,61.0 L248.6,61.9 L251.9,62.5 L254.3,63.3 L257.6,64.0 L260.9,64.7 L264.1,65.4 L266.6,66.1 L269.8,66.6 L273.1,66.9 L275.5,67.1 L278.8,67.3 L282.1,67.4 L285.3,67.5 L287.8,67.7 L291.0,67.8 L294.3,67.8 L296.7,67.9 L300.0,68.0 L300,74 L0,74 Z" fill="url(#g3)"/><path d="M0.0,6.0 L3.3,6.6 L5.7,7.5 L9.0,8.1 L12.2,8.7 L15.5,9.2 L17.9,9.9 L21.2,10.4 L24.5,11.3 L26.9,12.0 L30.2,12.8 L33.4,13.4 L36.7,14.2 L39.1,15.0 L42.4,15.8 L45.7,16.6 L48.1,17.2 L51.4,17.9 L54.6,18.5 L57.9,19.1 L60.3,19.6 L63.6,20.1 L66.8,20.6 L70.1,21.0 L72.6,21.4 L75.8,21.8 L79.1,22.1 L81.5,22.7 L84.8,23.3 L88.0,24.1 L91.3,24.8 L93.8,25.6 L97.0,26.2 L100.3,26.9 L102.7,27.6 L106.0,28.3 L109.2,28.9 L112.5,29.5 L114.9,30.2 L118.2,30.7 L121.5,31.3 L123.9,31.9 L127.2,32.4 L130.4,33.2 L133.7,34.0 L136.1,34.5 L139.4,35.1 L142.7,35.8 L145.1,36.5 L148.4,37.2 L151.6,38.0 L154.9,38.8 L157.3,39.6 L160.6,40.6 L163.9,41.3 L167.1,42.1 L169.6,43.0 L172.8,43.9 L176.1,44.6 L178.5,45.2 L181.8,45.8 L185.1,46.3 L188.3,47.0 L190.8,47.6 L194.0,48.3 L197.3,48.8 L199.7,49.5 L203.0,50.3 L206.2,51.1 L209.5,51.9 L212.0,52.6 L215.2,53.4 L218.5,54.2 L220.9,54.9 L224.2,55.7 L227.4,56.3 L230.7,57.0 L233.2,57.8 L236.4,58.7 L239.7,59.6 L242.1,60.4 L245.4,61.0 L248.6,61.9 L251.9,62.5 L254.3,63.3 L257.6,64.0 L260.9,64.7 L264.1,65.4 L266.6,66.1 L269.8,66.6 L273.1,66.9 L275.5,67.1 L278.8,67.3 L282.1,67.4 L285.3,67.5 L287.8,67.7 L291.0,67.8 L294.3,67.8 L296.7,67.9 L300.0,68.0" fill="none" stroke="#1f6fd6" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>350&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>67&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>25&nbsp;%</dd></div>
+        </dl>
+        <p>Trasa powiązana z talerzykiem B. Dla początkujących.</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlona</span><a class="link-arrow" href="#mapa" data-map="trasa-3">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--blue" data-cat="easy lit" data-reveal style="--d:0.18s">
+        <header class="piste__top">
+          <span class="pnum pnum--blue">4</span>
+          <div><h3>Trasa 4</h3><small>łatwa</small></div>
+          <span class="piste__st" data-piste="4"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fd6" stop-opacity=".34"/><stop offset="1" stop-color="#1f6fd6" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L3.1,6.3 L6.0,6.3 L9.1,6.3 L12.2,6.5 L15.1,6.6 L18.2,7.0 L21.3,7.6 L24.2,8.6 L27.3,9.9 L30.4,10.7 L33.2,11.3 L36.3,11.9 L39.4,12.4 L42.5,12.6 L45.4,12.7 L48.5,12.4 L51.6,11.9 L54.5,12.0 L57.6,12.9 L60.7,14.5 L63.6,15.0 L66.7,15.5 L69.8,15.7 L72.7,15.7 L75.8,15.9 L78.9,16.3 L81.8,17.0 L84.9,17.5 L88.0,17.9 L90.8,18.6 L93.9,19.6 L97.0,20.7 L99.9,22.3 L103.0,23.9 L106.1,25.3 L109.2,26.1 L112.1,26.2 L115.2,26.3 L118.3,27.2 L121.2,28.6 L124.3,30.0 L127.4,31.7 L130.3,33.4 L133.4,35.2 L136.5,37.0 L139.4,38.7 L142.5,40.5 L145.6,41.9 L148.5,43.0 L151.5,44.1 L154.6,45.1 L157.5,45.9 L160.6,46.7 L163.7,47.4 L166.6,48.1 L169.7,48.8 L172.8,49.4 L175.9,49.9 L178.8,50.5 L181.9,51.2 L185.0,51.8 L187.9,52.3 L191.0,52.6 L194.1,53.2 L197.0,53.9 L200.1,54.5 L203.2,53.9 L206.1,52.5 L209.2,51.1 L212.3,49.7 L215.1,48.4 L218.2,47.0 L221.3,46.5 L224.2,47.6 L227.3,48.8 L230.4,50.1 L233.3,51.2 L236.4,52.0 L239.5,52.7 L242.4,53.4 L245.5,54.1 L248.6,54.9 L251.7,55.6 L254.6,56.4 L257.7,57.1 L260.8,58.0 L263.7,58.9 L266.8,59.7 L269.9,60.6 L272.7,61.6 L275.8,62.5 L278.9,63.5 L281.8,64.6 L284.9,65.7 L288.0,66.8 L290.9,67.4 L294.0,67.7 L297.1,67.9 L300.0,68.0 L300,74 L0,74 Z" fill="url(#g4)"/><path d="M0.0,6.0 L3.1,6.3 L6.0,6.3 L9.1,6.3 L12.2,6.5 L15.1,6.6 L18.2,7.0 L21.3,7.6 L24.2,8.6 L27.3,9.9 L30.4,10.7 L33.2,11.3 L36.3,11.9 L39.4,12.4 L42.5,12.6 L45.4,12.7 L48.5,12.4 L51.6,11.9 L54.5,12.0 L57.6,12.9 L60.7,14.5 L63.6,15.0 L66.7,15.5 L69.8,15.7 L72.7,15.7 L75.8,15.9 L78.9,16.3 L81.8,17.0 L84.9,17.5 L88.0,17.9 L90.8,18.6 L93.9,19.6 L97.0,20.7 L99.9,22.3 L103.0,23.9 L106.1,25.3 L109.2,26.1 L112.1,26.2 L115.2,26.3 L118.3,27.2 L121.2,28.6 L124.3,30.0 L127.4,31.7 L130.3,33.4 L133.4,35.2 L136.5,37.0 L139.4,38.7 L142.5,40.5 L145.6,41.9 L148.5,43.0 L151.5,44.1 L154.6,45.1 L157.5,45.9 L160.6,46.7 L163.7,47.4 L166.6,48.1 L169.7,48.8 L172.8,49.4 L175.9,49.9 L178.8,50.5 L181.9,51.2 L185.0,51.8 L187.9,52.3 L191.0,52.6 L194.1,53.2 L197.0,53.9 L200.1,54.5 L203.2,53.9 L206.1,52.5 L209.2,51.1 L212.3,49.7 L215.1,48.4 L218.2,47.0 L221.3,46.5 L224.2,47.6 L227.3,48.8 L230.4,50.1 L233.3,51.2 L236.4,52.0 L239.5,52.7 L242.4,53.4 L245.5,54.1 L248.6,54.9 L251.7,55.6 L254.6,56.4 L257.7,57.1 L260.8,58.0 L263.7,58.9 L266.8,59.7 L269.9,60.6 L272.7,61.6 L275.8,62.5 L278.9,63.5 L281.8,64.6 L284.9,65.7 L288.0,66.8 L290.9,67.4 L294.0,67.7 L297.1,67.9 L300.0,68.0" fill="none" stroke="#1f6fd6" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>1200&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>195&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>40&nbsp;%</dd></div>
+        </dl>
+        <p>Daje możliwość „objechania” stromego początku tras 1 i 2. Łącznikowy talerzyk C.</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlony górny odcinek</span><a class="link-arrow" href="#mapa" data-map="trasa-4">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--blue" data-cat="easy" data-reveal style="--d:0.00s">
+        <header class="piste__top">
+          <span class="pnum pnum--blue">5</span>
+          <div><h3>Trasa 5</h3><small>łatwa</small></div>
+          <span class="piste__st" data-piste="5"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fd6" stop-opacity=".34"/><stop offset="1" stop-color="#1f6fd6" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L3.0,6.3 L6.0,6.3 L9.2,6.3 L12.2,6.4 L15.1,6.6 L18.1,6.9 L21.1,7.4 L24.3,8.3 L27.3,9.5 L30.3,10.5 L33.3,11.1 L36.5,11.7 L39.4,12.2 L42.4,12.6 L45.4,12.7 L48.4,12.6 L51.6,12.1 L54.6,11.9 L57.6,11.6 L60.6,11.5 L63.5,11.1 L66.7,11.3 L69.7,12.3 L72.7,13.7 L75.7,14.6 L78.9,15.6 L81.9,16.5 L84.9,17.4 L87.8,18.5 L90.8,19.3 L94.0,20.1 L97.0,20.9 L100.0,22.1 L103.0,23.2 L106.0,24.3 L109.2,25.3 L112.2,26.2 L115.1,26.8 L118.1,27.6 L121.1,28.4 L124.3,29.3 L127.3,30.4 L130.3,31.2 L133.3,32.0 L136.5,32.6 L139.4,33.2 L142.4,33.8 L145.4,34.4 L148.4,34.8 L151.6,35.3 L154.6,35.7 L157.6,36.6 L160.6,37.4 L163.5,38.0 L166.7,38.5 L169.7,39.0 L172.7,39.6 L175.7,40.0 L178.9,40.5 L181.9,41.0 L184.9,41.4 L187.8,41.8 L190.8,42.1 L194.0,42.3 L197.0,42.6 L200.0,42.9 L203.0,43.4 L206.0,43.7 L209.2,43.9 L212.2,44.3 L215.1,44.7 L218.1,45.1 L221.1,45.8 L224.3,46.4 L227.3,47.1 L230.3,47.8 L233.3,48.6 L236.5,49.7 L239.4,51.1 L242.4,52.5 L245.4,53.8 L248.4,55.1 L251.6,56.6 L254.6,58.0 L257.6,59.3 L260.6,60.5 L263.5,61.5 L266.7,62.2 L269.7,63.0 L272.7,63.9 L275.7,64.7 L278.9,65.4 L281.9,66.0 L284.9,66.5 L287.8,67.2 L290.8,67.5 L294.0,67.7 L297.0,67.9 L300.0,68.0 L300,74 L0,74 Z" fill="url(#g5)"/><path d="M0.0,6.0 L3.0,6.3 L6.0,6.3 L9.2,6.3 L12.2,6.4 L15.1,6.6 L18.1,6.9 L21.1,7.4 L24.3,8.3 L27.3,9.5 L30.3,10.5 L33.3,11.1 L36.5,11.7 L39.4,12.2 L42.4,12.6 L45.4,12.7 L48.4,12.6 L51.6,12.1 L54.6,11.9 L57.6,11.6 L60.6,11.5 L63.5,11.1 L66.7,11.3 L69.7,12.3 L72.7,13.7 L75.7,14.6 L78.9,15.6 L81.9,16.5 L84.9,17.4 L87.8,18.5 L90.8,19.3 L94.0,20.1 L97.0,20.9 L100.0,22.1 L103.0,23.2 L106.0,24.3 L109.2,25.3 L112.2,26.2 L115.1,26.8 L118.1,27.6 L121.1,28.4 L124.3,29.3 L127.3,30.4 L130.3,31.2 L133.3,32.0 L136.5,32.6 L139.4,33.2 L142.4,33.8 L145.4,34.4 L148.4,34.8 L151.6,35.3 L154.6,35.7 L157.6,36.6 L160.6,37.4 L163.5,38.0 L166.7,38.5 L169.7,39.0 L172.7,39.6 L175.7,40.0 L178.9,40.5 L181.9,41.0 L184.9,41.4 L187.8,41.8 L190.8,42.1 L194.0,42.3 L197.0,42.6 L200.0,42.9 L203.0,43.4 L206.0,43.7 L209.2,43.9 L212.2,44.3 L215.1,44.7 L218.1,45.1 L221.1,45.8 L224.3,46.4 L227.3,47.1 L230.3,47.8 L233.3,48.6 L236.5,49.7 L239.4,51.1 L242.4,52.5 L245.4,53.8 L248.4,55.1 L251.6,56.6 L254.6,58.0 L257.6,59.3 L260.6,60.5 L263.5,61.5 L266.7,62.2 L269.7,63.0 L272.7,63.9 L275.7,64.7 L278.9,65.4 L281.9,66.0 L284.9,66.5 L287.8,67.2 L290.8,67.5 L294.0,67.7 L297.0,67.9 L300.0,68.0" fill="none" stroke="#1f6fd6" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>1450&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>195&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>36&nbsp;%</dd></div>
+        </dl>
+        <p>Bardziej nartostrada niż trasa zjazdowa. Dla amatorów relaksu i pięknych widoków.</p>
+        <div class="piste__foot"><a class="link-arrow" href="#mapa" data-map="trasa-5">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--green" data-cat="easy kids lit" data-reveal style="--d:0.06s">
+        <header class="piste__top">
+          <span class="pnum pnum--green">6</span>
+          <div><h3>Trasa 6</h3><small>dla początkujących</small></div>
+          <span class="piste__st" data-piste="6"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22a050" stop-opacity=".34"/><stop offset="1" stop-color="#22a050" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L2.8,6.9 L5.7,7.8 L8.5,8.4 L12.8,9.5 L15.6,10.4 L18.5,11.3 L21.3,11.9 L24.2,12.8 L27.0,13.7 L29.9,14.6 L32.7,15.4 L37.0,16.3 L39.8,17.2 L42.7,18.1 L45.5,18.7 L48.3,19.6 L51.2,20.5 L54.0,21.4 L56.9,21.9 L61.1,22.5 L64.0,23.4 L66.8,24.3 L69.7,25.2 L72.5,26.1 L75.4,27.0 L78.2,27.8 L82.5,29.0 L85.3,30.2 L88.2,31.1 L91.0,32.0 L93.8,32.9 L96.7,33.8 L99.5,34.6 L102.4,35.5 L106.6,36.4 L109.5,37.0 L112.3,38.2 L115.2,39.1 L118.0,40.0 L120.9,40.8 L123.7,41.7 L126.5,42.3 L130.8,43.2 L133.6,44.1 L136.5,45.0 L139.3,45.6 L142.2,46.4 L145.0,47.3 L147.9,47.9 L152.1,48.5 L155.0,49.1 L157.8,49.7 L160.7,50.3 L163.5,50.9 L166.4,51.5 L169.2,51.8 L172.0,52.4 L176.3,52.9 L179.1,53.2 L182.0,53.8 L184.8,54.4 L187.7,54.7 L190.5,55.3 L193.4,55.6 L196.2,55.9 L200.5,56.2 L203.3,56.5 L206.2,56.8 L209.0,57.4 L211.8,58.0 L214.7,58.3 L217.5,59.1 L221.8,59.7 L224.6,60.6 L227.5,61.2 L230.3,61.8 L233.2,62.1 L236.0,62.4 L238.9,62.7 L241.7,63.0 L246.0,63.3 L248.8,63.6 L251.7,63.9 L254.5,64.2 L257.3,64.5 L260.2,64.8 L263.0,65.0 L265.9,65.6 L270.1,65.9 L273.0,66.2 L275.8,66.2 L278.7,66.2 L281.5,66.2 L284.4,65.9 L287.2,65.9 L291.5,65.9 L294.3,66.2 L297.2,66.8 L300.0,68.0 L300,74 L0,74 Z" fill="url(#g6)"/><path d="M0.0,6.0 L2.8,6.9 L5.7,7.8 L8.5,8.4 L12.8,9.5 L15.6,10.4 L18.5,11.3 L21.3,11.9 L24.2,12.8 L27.0,13.7 L29.9,14.6 L32.7,15.4 L37.0,16.3 L39.8,17.2 L42.7,18.1 L45.5,18.7 L48.3,19.6 L51.2,20.5 L54.0,21.4 L56.9,21.9 L61.1,22.5 L64.0,23.4 L66.8,24.3 L69.7,25.2 L72.5,26.1 L75.4,27.0 L78.2,27.8 L82.5,29.0 L85.3,30.2 L88.2,31.1 L91.0,32.0 L93.8,32.9 L96.7,33.8 L99.5,34.6 L102.4,35.5 L106.6,36.4 L109.5,37.0 L112.3,38.2 L115.2,39.1 L118.0,40.0 L120.9,40.8 L123.7,41.7 L126.5,42.3 L130.8,43.2 L133.6,44.1 L136.5,45.0 L139.3,45.6 L142.2,46.4 L145.0,47.3 L147.9,47.9 L152.1,48.5 L155.0,49.1 L157.8,49.7 L160.7,50.3 L163.5,50.9 L166.4,51.5 L169.2,51.8 L172.0,52.4 L176.3,52.9 L179.1,53.2 L182.0,53.8 L184.8,54.4 L187.7,54.7 L190.5,55.3 L193.4,55.6 L196.2,55.9 L200.5,56.2 L203.3,56.5 L206.2,56.8 L209.0,57.4 L211.8,58.0 L214.7,58.3 L217.5,59.1 L221.8,59.7 L224.6,60.6 L227.5,61.2 L230.3,61.8 L233.2,62.1 L236.0,62.4 L238.9,62.7 L241.7,63.0 L246.0,63.3 L248.8,63.6 L251.7,63.9 L254.5,64.2 L257.3,64.5 L260.2,64.8 L263.0,65.0 L265.9,65.6 L270.1,65.9 L273.0,66.2 L275.8,66.2 L278.7,66.2 L281.5,66.2 L284.4,65.9 L287.2,65.9 L291.5,65.9 L294.3,66.2 L297.2,66.8 L300.0,68.0" fill="none" stroke="#22a050" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>250&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>21&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>15&nbsp;%</dd></div>
+        </dl>
+        <p>Wzdłuż wyciągu „Sarajewo”.</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlona</span><span class="tag">wzdłuż wyciągu F</span><a class="link-arrow" href="#mapa" data-map="trasa-6">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--green" data-cat="easy kids lit" data-reveal style="--d:0.12s">
+        <header class="piste__top">
+          <span class="pnum pnum--green">7</span>
+          <div><h3>Trasa 7</h3><small>dla początkujących</small></div>
+          <span class="piste__st" data-piste="7"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22a050" stop-opacity=".34"/><stop offset="1" stop-color="#22a050" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L4.8,6.0 L4.8,6.0 L9.5,6.8 L14.3,6.8 L14.3,6.8 L19.0,6.8 L19.0,7.5 L23.8,7.5 L28.6,7.5 L28.6,7.5 L33.3,8.3 L38.1,8.3 L38.1,8.3 L42.9,8.3 L47.6,8.3 L47.6,9.1 L52.4,9.1 L52.4,9.1 L57.1,9.1 L61.9,9.9 L61.9,9.9 L66.7,9.9 L71.4,9.9 L71.4,9.9 L76.2,10.6 L81.0,10.6 L81.0,10.6 L85.7,11.4 L85.7,11.4 L90.5,11.4 L95.2,12.2 L95.2,12.2 L100.0,13.0 L104.8,13.0 L104.8,13.8 L109.5,13.8 L114.3,14.5 L114.3,14.5 L119.0,14.5 L119.0,15.3 L123.8,15.3 L128.6,16.1 L128.6,16.1 L133.3,16.8 L138.1,17.6 L138.1,17.6 L142.9,18.4 L147.6,19.2 L147.6,19.2 L152.4,19.9 L152.4,19.9 L157.1,20.7 L161.9,20.7 L161.9,21.5 L166.7,21.5 L171.4,22.3 L171.4,22.3 L176.2,23.0 L181.0,23.0 L181.0,23.8 L185.7,23.8 L190.5,24.6 L190.5,24.6 L195.2,24.6 L195.2,25.4 L200.0,25.4 L204.8,26.1 L204.8,26.1 L209.5,26.9 L214.3,26.9 L214.3,26.9 L219.0,27.7 L223.8,28.5 L223.8,28.5 L228.6,29.2 L228.6,29.2 L233.3,30.0 L238.1,30.8 L238.1,30.8 L242.9,31.6 L247.6,32.3 L247.6,32.3 L252.4,33.1 L257.1,33.1 L257.1,33.1 L261.9,33.9 L261.9,33.9 L266.7,33.9 L271.4,34.7 L271.4,34.7 L276.2,35.4 L281.0,35.4 L281.0,36.2 L285.7,36.2 L290.5,37.0 L290.5,37.0 L295.2,37.0 L295.2,37.0 L300.0,37.8 L300,74 L0,74 Z" fill="url(#g7)"/><path d="M0.0,6.0 L4.8,6.0 L4.8,6.0 L9.5,6.8 L14.3,6.8 L14.3,6.8 L19.0,6.8 L19.0,7.5 L23.8,7.5 L28.6,7.5 L28.6,7.5 L33.3,8.3 L38.1,8.3 L38.1,8.3 L42.9,8.3 L47.6,8.3 L47.6,9.1 L52.4,9.1 L52.4,9.1 L57.1,9.1 L61.9,9.9 L61.9,9.9 L66.7,9.9 L71.4,9.9 L71.4,9.9 L76.2,10.6 L81.0,10.6 L81.0,10.6 L85.7,11.4 L85.7,11.4 L90.5,11.4 L95.2,12.2 L95.2,12.2 L100.0,13.0 L104.8,13.0 L104.8,13.8 L109.5,13.8 L114.3,14.5 L114.3,14.5 L119.0,14.5 L119.0,15.3 L123.8,15.3 L128.6,16.1 L128.6,16.1 L133.3,16.8 L138.1,17.6 L138.1,17.6 L142.9,18.4 L147.6,19.2 L147.6,19.2 L152.4,19.9 L152.4,19.9 L157.1,20.7 L161.9,20.7 L161.9,21.5 L166.7,21.5 L171.4,22.3 L171.4,22.3 L176.2,23.0 L181.0,23.0 L181.0,23.8 L185.7,23.8 L190.5,24.6 L190.5,24.6 L195.2,24.6 L195.2,25.4 L200.0,25.4 L204.8,26.1 L204.8,26.1 L209.5,26.9 L214.3,26.9 L214.3,26.9 L219.0,27.7 L223.8,28.5 L223.8,28.5 L228.6,29.2 L228.6,29.2 L233.3,30.0 L238.1,30.8 L238.1,30.8 L242.9,31.6 L247.6,32.3 L247.6,32.3 L252.4,33.1 L257.1,33.1 L257.1,33.1 L261.9,33.9 L261.9,33.9 L266.7,33.9 L271.4,34.7 L271.4,34.7 L276.2,35.4 L281.0,35.4 L281.0,36.2 L285.7,36.2 L290.5,37.0 L290.5,37.0 L295.2,37.0 L295.2,37.0 L300.0,37.8" fill="none" stroke="#22a050" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>100&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>4&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>8&nbsp;%</dd></div>
+        </dl>
+        <p>Wzdłuż wyciągu „Wisełka” – „Tyci-Tyci”.</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlona</span><span class="tag">wzdłuż wyciągu E</span><a class="link-arrow" href="#mapa" data-map="trasa-7">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+      <article class="piste piste--green" data-cat="easy kids lit" data-reveal style="--d:0.18s">
+        <header class="piste__top">
+          <span class="pnum pnum--green">8</span>
+          <div><h3>Trasa 8</h3><small>dla początkujących</small></div>
+          <span class="piste__st" data-piste="8"></span>
+        </header>
+        <svg class="prof" viewBox="0 0 300 74" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22a050" stop-opacity=".34"/><stop offset="1" stop-color="#22a050" stop-opacity="0"/></linearGradient></defs><path d="M0.0,6.0 L0.0,6.8 L6.2,6.8 L6.2,7.5 L12.5,8.3 L12.5,8.3 L18.8,9.1 L18.8,9.1 L25.0,9.9 L25.0,10.7 L31.2,10.7 L31.2,11.4 L37.5,11.4 L37.5,12.2 L43.8,12.2 L43.8,13.0 L50.0,13.0 L50.0,13.8 L56.2,13.8 L56.2,14.5 L62.5,14.5 L62.5,14.5 L68.8,15.3 L68.8,15.3 L75.0,16.1 L75.0,16.1 L81.2,16.8 L81.2,16.8 L87.5,17.6 L87.5,18.4 L93.8,18.4 L93.8,19.2 L100.0,19.9 L100.0,19.9 L106.2,20.7 L106.2,21.5 L112.5,22.3 L112.5,22.3 L118.8,23.0 L118.8,23.8 L125.0,24.6 L125.0,24.6 L131.2,25.4 L131.2,25.4 L131.2,26.2 L137.5,26.2 L137.5,26.9 L143.8,27.7 L143.8,27.7 L150.0,28.5 L150.0,29.2 L156.2,30.0 L156.2,30.8 L162.5,30.8 L162.5,31.6 L168.8,32.3 L168.8,32.3 L175.0,33.1 L175.0,33.1 L181.2,33.9 L181.2,34.7 L187.5,34.7 L187.5,35.4 L193.8,36.2 L193.8,36.2 L200.0,37.0 L200.0,37.0 L206.2,37.8 L206.2,37.8 L212.5,38.5 L212.5,38.5 L218.8,39.3 L218.8,40.1 L225.0,40.1 L225.0,40.9 L231.2,41.7 L231.2,42.4 L237.5,42.4 L237.5,43.2 L243.8,44.0 L243.8,44.8 L250.0,44.8 L250.0,45.5 L256.2,46.3 L256.2,47.1 L262.5,47.1 L262.5,47.8 L262.5,48.6 L268.8,48.6 L268.8,49.4 L275.0,49.4 L275.0,50.2 L281.2,50.2 L281.2,50.9 L287.5,51.7 L287.5,51.7 L293.8,52.5 L293.8,53.3 L300.0,53.3 L300.0,54.0 L300,74 L0,74 Z" fill="url(#g8)"/><path d="M0.0,6.0 L0.0,6.8 L6.2,6.8 L6.2,7.5 L12.5,8.3 L12.5,8.3 L18.8,9.1 L18.8,9.1 L25.0,9.9 L25.0,10.7 L31.2,10.7 L31.2,11.4 L37.5,11.4 L37.5,12.2 L43.8,12.2 L43.8,13.0 L50.0,13.0 L50.0,13.8 L56.2,13.8 L56.2,14.5 L62.5,14.5 L62.5,14.5 L68.8,15.3 L68.8,15.3 L75.0,16.1 L75.0,16.1 L81.2,16.8 L81.2,16.8 L87.5,17.6 L87.5,18.4 L93.8,18.4 L93.8,19.2 L100.0,19.9 L100.0,19.9 L106.2,20.7 L106.2,21.5 L112.5,22.3 L112.5,22.3 L118.8,23.0 L118.8,23.8 L125.0,24.6 L125.0,24.6 L131.2,25.4 L131.2,25.4 L131.2,26.2 L137.5,26.2 L137.5,26.9 L143.8,27.7 L143.8,27.7 L150.0,28.5 L150.0,29.2 L156.2,30.0 L156.2,30.8 L162.5,30.8 L162.5,31.6 L168.8,32.3 L168.8,32.3 L175.0,33.1 L175.0,33.1 L181.2,33.9 L181.2,34.7 L187.5,34.7 L187.5,35.4 L193.8,36.2 L193.8,36.2 L200.0,37.0 L200.0,37.0 L206.2,37.8 L206.2,37.8 L212.5,38.5 L212.5,38.5 L218.8,39.3 L218.8,40.1 L225.0,40.1 L225.0,40.9 L231.2,41.7 L231.2,42.4 L237.5,42.4 L237.5,43.2 L243.8,44.0 L243.8,44.8 L250.0,44.8 L250.0,45.5 L256.2,46.3 L256.2,47.1 L262.5,47.1 L262.5,47.8 L262.5,48.6 L268.8,48.6 L268.8,49.4 L275.0,49.4 L275.0,50.2 L281.2,50.2 L281.2,50.9 L287.5,51.7 L287.5,51.7 L293.8,52.5 L293.8,53.3 L300.0,53.3 L300.0,54.0" fill="none" stroke="#22a050" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>
+        <dl class="piste__nums">
+          <div><dt>długość</dt><dd>50&nbsp;m</dd></div>
+          <div><dt>przewyższenie</dt><dd>6&nbsp;m</dd></div>
+          <div><dt>maks. nachylenie</dt><dd>14&nbsp;%</dd></div>
+        </dl>
+        <p>Wzdłuż przenośnika taśmowego (tasiemki).</p>
+        <div class="piste__foot"><span class="tag tag--lit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>oświetlona</span><span class="tag">wzdłuż wyciągu D</span><a class="link-arrow" href="#mapa" data-map="trasa-8">Zobacz w 3D <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
+    </div>
+
+    <div class="lifts" id="wyciagi">
+      <div class="lifts__head" data-reveal><span class="eyebrow">Wyciągi</span><h2>Sześć wyciągów, jeden karnet</h2></div>
+      <ul class="lifts__list">
+        <li data-reveal style="--d:0.00s">
+          <span class="lnum">A</span>
+          <div class="lift__name"><b>Kolej linowa 4-osobowa</b><small>z chodnikiem rozbiegowym, latem wjazd turystyczny</small></div>
+          <span class="lift__v"><b>1000&nbsp;m</b><small>długość</small></span>
+          <span class="lift__v"><b>196&nbsp;m</b><small>w górę</small></span>
+          <span class="lift__v"><b>2200 os./h</b><small>przepustowość</small></span>
+          <span class="lift__st" data-lift="A"></span>
+          <a class="lift__go" href="#mapa" data-map="wyciag-a" aria-label="Wyciąg A w 3D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></a>
+        </li>
+        <li data-reveal style="--d:0.05s">
+          <span class="lnum">B</span>
+          <div class="lift__name"><b>Wyciąg talerzykowy</b><small>dolna polana, trasa 3</small></div>
+          <span class="lift__v"><b>350&nbsp;m</b><small>długość</small></span>
+          <span class="lift__v"><b>70&nbsp;m</b><small>w górę</small></span>
+          <span class="lift__v"><b>600 os./h</b><small>przepustowość</small></span>
+          <span class="lift__st" data-lift="B"></span>
+          <a class="lift__go" href="#mapa" data-map="wyciag-b" aria-label="Wyciąg B w 3D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></a>
+        </li>
+        <li data-reveal style="--d:0.10s">
+          <span class="lnum">C</span>
+          <div class="lift__name"><b>Wyciąg talerzykowy</b><small>górna polana, łącznik tras 2 i 4, pomiar czasu</small></div>
+          <span class="lift__v"><b>100&nbsp;m</b><small>długość</small></span>
+          <span class="lift__v"><b>27&nbsp;m</b><small>w górę</small></span>
+          <span class="lift__v"><b>600 os./h</b><small>przepustowość</small></span>
+          <span class="lift__st" data-lift="C"></span>
+          <a class="lift__go" href="#mapa" data-map="wyciag-c" aria-label="Wyciąg C w 3D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></a>
+        </li>
+        <li data-reveal style="--d:0.15s">
+          <span class="lnum">D</span>
+          <div class="lift__name"><b>Przenośnik taśmowy</b><small>strefa dla dzieci z karuzelą Rotondo</small></div>
+          <span class="lift__v"><b>50&nbsp;m</b><small>długość</small></span>
+          <span class="lift__v"><b>8&nbsp;m</b><small>w górę</small></span>
+          <span class="lift__v"><b>—</b><small>&nbsp;</small></span>
+          <span class="lift__st" data-lift="D"></span>
+          <a class="lift__go" href="#mapa" data-map="wyciag-d" aria-label="Wyciąg D w 3D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></a>
+        </li>
+        <li data-reveal style="--d:0.20s">
+          <span class="lnum">E</span>
+          <div class="lift__name"><b>Wyciąg zaczepowy „Wisełka”</b><small>„Tyci-Tyci”, trasa 7</small></div>
+          <span class="lift__v"><b>100&nbsp;m</b><small>długość</small></span>
+          <span class="lift__v"><b>8&nbsp;m</b><small>w górę</small></span>
+          <span class="lift__v"><b>—</b><small>&nbsp;</small></span>
+          <span class="lift__st" data-lift="E"></span>
+          <a class="lift__go" href="#mapa" data-map="wyciag-e" aria-label="Wyciąg E w 3D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></a>
+        </li>
+        <li data-reveal style="--d:0.25s">
+          <span class="lnum">F</span>
+          <div class="lift__name"><b>Wyciąg talerzykowy „Sarajewo”</b><small>trasa 6 dla początkujących</small></div>
+          <span class="lift__v"><b>220&nbsp;m</b><small>długość</small></span>
+          <span class="lift__v"><b>20&nbsp;m</b><small>w górę</small></span>
+          <span class="lift__v"><b>—</b><small>&nbsp;</small></span>
+          <span class="lift__st" data-lift="F"></span>
+          <a class="lift__go" href="#mapa" data-map="wyciag-f" aria-label="Wyciąg F w 3D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="wieczorem">
+  <img class="band__img" src="assets/img/night-1600.webp" srcset="assets/img/night-800.webp 800w, assets/img/night-1600.webp 1600w, assets/img/night-2400.webp 2400w" sizes="100vw" width="2400" height="1500" alt="Oświetlone trasy Cieńkowa wieczorem, widok z mapy 3D" loading="lazy">
+  <div class="container band__inner" data-reveal>
+    <span class="eyebrow eyebrow--glass">Jazda wieczorna</span>
+    <h2>Wieczorem świecą trasy 1 i 3, górne odcinki 2 i 4 oraz strefa dla dzieci</h2>
+    <p>Codziennie w sezonie 17:00–21:00. Karnet wieczorny: 105&nbsp;zł normalny, 90&nbsp;zł ulgowy.</p>
+    <a class="btn btn--ghost" href="#mapa" data-map="" data-mood="night"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>Zobacz nocą w 3D</a>
+  </div>
+</section>
+
+<section class="section section--alt" id="cennik">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <div><span class="eyebrow">Cennik</span><h2>Karnety i wjazdy</h2>
+      <p>Cennik sezonu 2025/2026 ze strony stacji. Ceny na nowy sezon poda stacja.</p></div>
+      <a class="btn btn--accent" href="https://cienkow.e-skipass.pl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>Kup karnet online <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+    </div>
+    <div class="prices" data-reveal>
+      <div class="tabs__nav" role="tablist" aria-label="Rodzaje karnetów"><button role="tab" id="t-czas" aria-controls="p-czas" aria-selected="true" tabindex="0">Karnety czasowe</button><button role="tab" id="t-wispass" aria-controls="p-wispass" aria-selected="false" tabindex="-1">WiSpass — kilka dni</button><button role="tab" id="t-nauka" aria-controls="p-nauka" aria-selected="false" tabindex="-1">Karnety szkoleniowe</button><button role="tab" id="t-wjazdy" aria-controls="p-wjazdy" aria-selected="false" tabindex="-1">Pojedyncze wjazdy</button></div>
+      <div class="tabs__panel" role="tabpanel" id="p-czas" aria-labelledby="t-czas">
+            <p class="ptab__note">na wyciągach A–F w godzinach otwarcia stacji</p>
+            <table class="ptable"><thead><tr><th></th><th>Normalny</th><th>Ulgowy</th></tr></thead><tbody><tr><th scope="row">2 godziny<small>od pierwszego użycia</small></th><td>105&nbsp;zł</td><td>90&nbsp;zł</td></tr><tr><th scope="row">3 godziny<small>od pierwszego użycia</small></th><td>115&nbsp;zł</td><td>95&nbsp;zł</td></tr><tr><th scope="row">4 godziny<small>od pierwszego użycia</small></th><td>120&nbsp;zł</td><td>100&nbsp;zł</td></tr><tr><th scope="row">6 godzin<small>od pierwszego użycia</small></th><td>135&nbsp;zł</td><td>110&nbsp;zł</td></tr><tr><th scope="row">Wieczorny<small>17:00–21:00</small></th><td>105&nbsp;zł</td><td>90&nbsp;zł</td></tr><tr><th scope="row">Całodzienny<small>8:00–21:00</small></th><td>170&nbsp;zł</td><td>145&nbsp;zł</td></tr></tbody></table>
+          </div><div class="tabs__panel" role="tabpanel" id="p-wispass" aria-labelledby="t-wispass" hidden>
+            <p class="ptab__note">Wiślański Skipass, ważny także na innych stacjach w Wiśle</p>
+            <table class="ptable"><thead><tr><th></th><th>Normalny</th><th>Ulgowy</th></tr></thead><tbody><tr><th scope="row">2 kolejne dni</th><td>310&nbsp;zł</td><td>265&nbsp;zł</td></tr><tr><th scope="row">3 kolejne dni</th><td>435&nbsp;zł</td><td>370&nbsp;zł</td></tr><tr><th scope="row">4 kolejne dni</th><td>550&nbsp;zł</td><td>465&nbsp;zł</td></tr><tr><th scope="row">5 kolejnych dni</th><td>655&nbsp;zł</td><td>550&nbsp;zł</td></tr><tr><th scope="row">6 kolejnych dni</th><td>755&nbsp;zł</td><td>630&nbsp;zł</td></tr><tr><th scope="row">7 dowolnych dni</th><td>960&nbsp;zł</td><td>800&nbsp;zł</td></tr></tbody></table>
+          </div><div class="tabs__panel" role="tabpanel" id="p-nauka" aria-labelledby="t-nauka" hidden>
+            <p class="ptab__note">na wyciągach B, D, E, F — do nauki jazdy</p>
+            <table class="ptable"><thead><tr><th></th><th>Cena</th></tr></thead><tbody><tr><th scope="row">1 godzina<small>od pierwszego użycia</small></th><td>50&nbsp;zł</td></tr><tr><th scope="row">2 godziny<small>od pierwszego użycia</small></th><td>55&nbsp;zł</td></tr></tbody></table>
+          </div><div class="tabs__panel" role="tabpanel" id="p-wjazdy" aria-labelledby="t-wjazdy" hidden>
+            <p class="ptab__note">karnety przejazdowe, ważne do końca sezonu</p>
+            <table class="ptable"><thead><tr><th></th><th>Cena</th></tr></thead><tbody><tr><th scope="row">Kolej A — 1 wjazd<small>z nartami lub deską</small></th><td>22&nbsp;zł</td></tr><tr><th scope="row">Kolej A — 4 wjazdy<small>z nartami lub deską</small></th><td>80&nbsp;zł</td></tr><tr><th scope="row">Kolej A — 9 wjazdów<small>z nartami lub deską</small></th><td>180&nbsp;zł</td></tr><tr><th scope="row">Kolej A — turystycznie w górę<small>o pełnych godzinach, bramka VIP</small></th><td>35&nbsp;zł</td></tr><tr><th scope="row">Kolej A — turystycznie w obie strony<small>o pełnych godzinach, bramka VIP</small></th><td>60&nbsp;zł</td></tr><tr><th scope="row">Talerzyk B — 1 wjazd</th><td>10&nbsp;zł</td></tr><tr><th scope="row">Taśma D lub wyciąg E — 1 wjazd</th><td>5&nbsp;zł</td></tr></tbody></table>
+          </div>
+      <ul class="pnotes">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 11h8M9 21l3-6 3 6"/></svg>Dzieci do 4 lat gratis, tylko z opiekunem (1 opiekun — 1 dziecko).</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>Ulgowy: dzieci 4–12 lat i seniorzy 65+ (z dokumentem). Kaucja za kartę 10&nbsp;zł.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Karnet jest imienny dla jednej osoby. Nie kupuj używanego — karnety są blokowane.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="dzieci">
+  <div class="container">
+    <div class="split" data-reveal>
+      <figure class="split__img"><img src="assets/img/kids-1000.webp" srcset="assets/img/kids-640.webp 640w, assets/img/kids-1000.webp 1000w, assets/img/kids-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 50vw" width="1600" height="1143" alt="Strefa dla początkujących przy dolnej stacji: trasy 6, 7 i 8" loading="lazy"></figure>
+      <div class="split__copy">
+        <span class="eyebrow">Dla dzieci i początkujących</span>
+        <h2>Pierwsze kroki na nartach, 200 metrów od parkingu</h2>
+        <p>Przy dolnej stacji działa strefa dla dzieci z przenośnikiem taśmowym 50 m i karuzelą Rotondo, a obok przedszkola narciarskie i snowboardowe z instruktorami i animatorami.</p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Trzy trasy dla początkujących: 250, 100 i 50 metrów</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Wszystkie oświetlone do 21:00</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Karnet szkoleniowy od 50&nbsp;zł za godzinę (wyciągi B, D, E, F)</li>
+        </ul>
+        <a class="btn btn--outline" href="#mapa" data-map="" data-easy="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8M12 13c0-4 3-7 8-7 0 4-3 7-8 7zM12 13C12 9.5 9.5 7 5 7c0 3.5 2.5 6 7 6z"/></svg>Pokaż łatwe trasy w 3D</a>
+      </div>
+    </div>
+    <h3 class="sub-h" data-reveal>Szkoły i wypożyczalnie na stacji</h3>
+    <div class="schools">
+      <article class="school" data-reveal style="--d:0.00s"><h4>Skizy</h4><p>Szkoła w strukturach SITN, Centrum Testowe Rossignol i Dynastar z wypożyczalnią. Narty i snowboard dla dzieci, początkujących i zaawansowanych.</p><div class="school__links"><a href="http://www.skizy.pl/" target="_blank" rel="noopener">skizy.pl <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="school" data-reveal style="--d:0.06s"><h4>CienkowSki</h4><p>Wypożyczalnia i instruktorzy 10 metrów od kasy. Sprzęt dla dzieci i dorosłych, szafki na buty.</p><div class="school__links"><a href="http://www.cienkowski.pl/" target="_blank" rel="noopener">cienkowski.pl <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a href="tel:+48731690395"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>731 690 395</a></div></article><article class="school" data-reveal style="--d:0.12s"><h4>BC Cross</h4><p>Od początku lat 90. Instruktorzy PZN i snowboardu, zajęcia dla grup i osób indywidualnych.</p><div class="school__links"><a href="http://www.bccross.pl/" target="_blank" rel="noopener">bccross.pl <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="school" data-reveal style="--d:0.18s"><h4>Ski-Carv</h4><p>Szkoła od 1997 roku z wypożyczalnią Atomic. Pakiet rodzinny i przedszkole narciarskie dla dzieci 5–12 lat.</p><div class="school__links"><a href="http://www.skicarv.pl/" target="_blank" rel="noopener">skicarv.pl <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="jedzenie">
+  <div class="container">
+    <div class="section__head" data-reveal><div><span class="eyebrow">Jedzenie i nocleg</span><h2>Ciepło, szybko i blisko stoku</h2></div></div>
+    <div class="places">
+      <article class="place place--wide" data-reveal>
+        <img src="assets/img/base-1000.webp" srcset="assets/img/base-640.webp 640w, assets/img/base-1000.webp 1000w, assets/img/base-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 60vw" width="1600" height="1143" alt="Dolna stacja: kasa, bistro, kawiarnia i hotel" loading="lazy">
+        <div class="place__body"><span class="place__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V6M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></svg></span><h3>Hotel Ogrodzisko ***</h3><p>Baza noclegowa i gastronomiczna przy wyciągu, prowadzona przez właściciela stacji.</p><a class="link-arrow" href="http://www.ogrodzisko.nat.pl/" target="_blank" rel="noopener">Rezerwuj nocleg <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+      <article class="place" data-reveal style="--d:.08s"><div class="place__body"><span class="place__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-12 0z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17M8 2v3M12 2v3"/></svg></span><h3>Bistro Cieńkowskie</h3><p>Szybko, smacznie i na wynos: domowe zupy, pierogi, pizza w kawałkach, zapiekanki. Osobny punkt z gorącymi napojami i grzańcem.</p></div></article>
+      <article class="place" data-reveal style="--d:.16s"><div class="place__body"><span class="place__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-12 0z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17M8 2v3M12 2v3"/></svg></span><h3>Cafe Peron</h3><p>Kameralna kawiarnia w budynku GOPR z tarasem widokowym na stok: świeżo mielona kawa, czekolada i domowe cynamonki.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kamery">
+  <div class="container">
+    <div class="section__head" data-reveal><div><span class="eyebrow">Kamery na stoku</span><h2>Zobacz, jak jest teraz</h2><p>Cztery kamery na żywo — obraz otwiera się na stronie stacji.</p></div></div>
+    <div class="cams">
+      <a class="cam" href="https://www.cienkownarty.pl/zima/kamery-on-line,3.html" target="_blank" rel="noopener" data-reveal style="--d:0.00s"><img src="assets/img/top-1000.webp" srcset="assets/img/top-640.webp 640w, assets/img/top-1000.webp 1000w, assets/img/top-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 25vw" width="1600" height="1000" alt="Panorama — górna stacja" loading="lazy"><span class="cam__live"><i></i>na żywo</span><b>Panorama — górna stacja</b><small>widok ze szczytu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></small></a><a class="cam" href="https://www.cienkownarty.pl/zima/kamery-on-line,3.html" target="_blank" rel="noopener" data-reveal style="--d:0.06s"><img src="assets/img/hero-wide-1500.webp" srcset="assets/img/hero-wide-900.webp 900w, assets/img/hero-wide-1500.webp 1500w, assets/img/hero-wide-2400.webp 2400w" sizes="(max-width: 640px) 100vw, 25vw" width="2400" height="1333" alt="Panorama trasy nr 1" loading="lazy"><span class="cam__live"><i></i>na żywo</span><b>Panorama trasy nr 1</b><small>cały stok <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></small></a><a class="cam" href="https://www.cienkownarty.pl/zima/kamery-on-line,3.html" target="_blank" rel="noopener" data-reveal style="--d:0.12s"><img src="assets/img/base-1000.webp" srcset="assets/img/base-640.webp 640w, assets/img/base-1000.webp 1000w, assets/img/base-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 25vw" width="1600" height="1143" alt="Dolna stacja" loading="lazy"><span class="cam__live"><i></i>na żywo</span><b>Dolna stacja</b><small>kasa i wyciągi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></small></a><a class="cam" href="https://www.cienkownarty.pl/zima/kamery-on-line,3.html" target="_blank" rel="noopener" data-reveal style="--d:0.18s"><img src="assets/img/kids-1000.webp" srcset="assets/img/kids-640.webp 640w, assets/img/kids-1000.webp 1000w, assets/img/kids-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 25vw" width="1600" height="1143" alt="Strefa dla dzieci" loading="lazy"><span class="cam__live"><i></i>na żywo</span><b>Strefa dla dzieci</b><small>trasy 6–8 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></small></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="dojazd">
+  <div class="container">
+    <div class="section__head" data-reveal><div><span class="eyebrow">Dojazd i kontakt</span><h2>Najlepszy dojazd do wyciągu w Wiśle</h2><p>Utwardzone parkingi bez podjazdów, do 200 metrów od kolei i wyciągów.</p></div></div>
+    <div class="go">
+      <article class="go__card" data-reveal>
+        <span class="go__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14M3 16v-4l2-5h14l2 5v4h-2M5 16H3"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></svg></span><h3>Samochodem</h3>
+        <p>Do Wisły, mijamy centrum, przed stacją benzynową w lewo w drogę nr 942 (kierunek Bielsko, Szczyrk). Zjazd do stacji w prawo, 1 km za skocznią narciarską.</p>
+        <div class="go__btns"><a class="btn btn--accent btn--sm" href="https://www.google.com/maps/dir/?api=1&destination=49.63179,18.92974" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>Parking górny</a><a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/dir/?api=1&destination=49.63307,18.92894" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>Parking dolny</a></div>
+        <small class="go__note">Oba parkingi płatne.</small>
+      </article>
+      <article class="go__card" data-reveal style="--d:.08s">
+        <span class="go__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".5"/><circle cx="16" cy="14.5" r=".5"/></svg></span><h3>Pociągiem lub autobusem</h3>
+        <p>Do Wisły Uzdrowiska, dalej taksówką lub autobusem w kierunku Wisła-Malinka albo Salmopol. Przystanek: Wisła-Malinka Spółdzielnia.</p>
+      </article>
+      <article class="go__card go__card--contact" data-reveal style="--d:.16s">
+        <span class="go__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3>Kontakt</h3>
+        <ul class="contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>ul. Malinka 8, 43-460 Wisła-Malinka</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+48801006001">801 006 001</a><small>infolinia 8:00–16:00</small></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:cienkow@nat.pl">cienkow@nat.pl</a></li>
+        </ul>
+        <div class="social"><a href="https://www.facebook.com/Cienkow" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3h-3V7a1 1 0 0 1 1-1h2z"/></svg></a><a href="https://www.instagram.com/cienkownarty.pl/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a><a href="http://www.youtube.com/NATwczasy" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand"><img src="assets/brand/logo.png" width="473" height="99" alt="Cieńków — Stacja Narciarska" loading="lazy"><p>Stacja Narciarska Cieńków, Wisła-Malinka. Właściciel: Nadwiślańska Agencja Turystyczna Sp.&nbsp;z&nbsp;o.o., ul. Towarowa 23, 43-100 Tychy.</p></div>
+    <div><h4>Na stoku</h4><ul><li><a href="#warunki">Warunki na dziś</a></li><li><a href="#mapa">Mapa 3D</a></li><li><a href="#trasy">Trasy</a></li><li><a href="#wyciagi">Wyciągi</a></li><li><a href="#kamery">Kamery</a></li></ul></div>
+    <div><h4>Karnety</h4><ul><li><a href="#cennik">Cennik</a></li><li><a href="https://cienkow.e-skipass.pl/" target="_blank" rel="noopener">Sklep online</a></li><li><a href="https://www.cienkownarty.pl/zima/regulamin,5.html" target="_blank" rel="noopener">Regulamin stacji</a></li></ul></div>
+    <div><h4>Kontakt</h4><ul><li><a href="tel:+48801006001">801 006 001</a></li><li><a href="mailto:cienkow@nat.pl">cienkow@nat.pl</a></li><li>ul. Malinka 8, Wisła</li></ul></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>Projekt nowej strony — wersja demonstracyjna. Treści i ceny: cienkownarty.pl.</span>
+    <span>Mapa 3D: model terenu GUGiK · © OpenStreetMap · pogoda Open-Meteo</span>
+  </div>
+</footer>
+
+<script>window.STATUS = {"updated": "2026-12-11T09:55", "station": {"days": [{"d": "2026-12-11", "open": false, "hours": null}, {"d": "2026-12-12", "open": false, "hours": null}, {"d": "2026-12-13", "open": false, "hours": null}], "open": false, "hours": "8:00–21:00", "evening": "17:00–21:00", "pistes": {"1": {"open": false, "snow": null}, "2": {"open": false, "snow": null}, "3": {"open": false, "snow": null}, "4": {"open": false, "snow": null}, "5": {"open": false, "snow": null}, "6": {"open": false, "snow": null}, "7": {"open": false, "snow": null}, "8": {"open": false, "snow": null}}, "lifts": {"A": {"open": false}, "B": {"open": false}, "C": {"open": false}, "D": {"open": false}, "E": {"open": false}, "F": {"open": false}}}, "weather": {"time": "2026-12-11T09:45", "base": {"t": 0.3, "code": 61}, "top": {"t": -0.9, "code": 75}, "wind": 13.0, "gust": 34.6, "snowDepth": 18, "days": [{"d": "2026-12-11", "code": 75, "tmax": 0.4, "tmin": -4.3, "snow": 5.32}, {"d": "2026-12-12", "code": 73, "tmax": -2.6, "tmin": -4.4, "snow": 3.43}, {"d": "2026-12-13", "code": 73, "tmax": 0.3, "tmin": -4.0, "snow": 3.73}]}, "sample": {"days": [{"d": "2026-12-11", "open": true, "hours": "8:00–21:00"}, {"d": "2026-12-12", "open": true, "hours": "8:00–21:00"}, {"d": "2026-12-13", "open": true, "hours": "8:00–21:00"}], "open": true, "hours": "8:00–21:00", "evening": "17:00–21:00", "pistes": {"1": {"open": true, "snow": 60}, "2": {"open": false, "snow": null}, "3": {"open": true, "snow": 45}, "4": {"open": true, "snow": 55}, "5": {"open": false, "snow": null}, "6": {"open": true, "snow": 40}, "7": {"open": true, "snow": 40}, "8": {"open": true, "snow": 40}}, "lifts": {"A": {"open": true}, "B": {"open": true}, "C": {"open": true}, "D": {"open": true}, "E": {"open": true}, "F": {"open": true}}}, "liveWeather": false};</script>
+<script src="assets/js/site.js?v=1796983676" defer></script>
+</body>
+</html>
