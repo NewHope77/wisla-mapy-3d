@@ -100,17 +100,38 @@ export function readHome(html) {
   const m = /(\d{1,2}[:.]\d{2})\s*[-–]\s*(\d{1,2}[:.]\d{2})\s+Sezon\s+(\S+)/i.exec(plain(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')));
   return m ? { open: /^otwart/i.test(m[3]), hours: hm(m[1]) + '–' + hm(m[2]), live: true, age: 0 } : null;
 }
+/* A station whose home page lists its days, lifts and runs (station.json: live.page = that page in the WordPress public API):
+   "15/02/2026 Niedziela CZYNNE w godz. 08.00-15.30 i 17.00-21.00", "H0 kanapa 4-os. 815 m Czynny", "1 CZERWONA 900 m Otwarta" */
+export function readPage(html) {
+  const s = plain(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')), days = {}, lifts = {}, pistes = {}, at = [...s.matchAll(/(\d{2})\/(\d{2})\/(\d{4})\s/g)];
+  at.forEach((m, i) => {
+    const b = m.index + m[0].length, t = s.slice(b, Math.min(i + 1 < at.length ? at[i + 1].index : 1e9, b + 110)).split(/\[|CENNIK/)[0];
+    const r = [...t.matchAll(/(\d{1,2})[.:](\d{2})\s*[-–—]\s*(\d{1,2})[.:](\d{2})/g)].map(q => [+q[1] + ':' + q[2], +q[3] + ':' + q[4]]);
+    const open = !/nieczynn/i.test(t) && (r.length > 0 || /czynn/i.test(t));
+    if (open || /nieczynn/i.test(t)) days[`${m[3]}-${m[2]}-${m[1]}`] = { open, hours: open && r.length ? r[0][0] + '–' + r[r.length - 1][1] : null, groom: open && r.length > 1 ? [r[0][1], r[1][0]] : null };
+  });
+  for (const m of s.matchAll(/\b(H\d)\s[^[]{0,50}?\sm\s+(Nieczynn|Czynn)/gi)) lifts[m[1].toUpperCase()] = /^cz/i.test(m[2]);
+  for (const m of (s.split(/Trasy zjazdowe/i)[1] || '').slice(0, 900).matchAll(/(?:^|\s)(\d)\s+[A-ZĄĆĘŁŃÓŚŹŻ-]{4,}\s+[\d\s]+m\s+(Otwart|Zamkni)/gi)) pistes[m[1]] = /^otw/i.test(m[2]);
+  return Object.keys(days).length || Object.keys(lifts).length ? { days, lifts, pistes } : null;
+}
+/* a day as that page tells it; a day it does not list yet is left open ("none"), never called closed;
+   but today, when the page's dates are old and every lift on it is out of service, is closed (before the season) */
+export function pageDay(pg, d, usual, today) {
+  const L = Object.values(pg.lifts), x = pg.days[d] || (today && L.length && !L.some(Boolean) ? { open: false } : null); if (!x) return { d, open: true, hours: usual, sure: false, none: true, groom: null };
+  return { d, open: x.open, hours: x.open ? x.hours || usual : null, sure: true, groom: x.groom || null };
+}
 const get = async (url, ms = 9000) => {
   const c = new AbortController(), id = setTimeout(() => c.abort(), ms);
   try { const r = await fetch(url, { signal: c.signal }); if (!r.ok) throw new Error(r.status); return r; } finally { clearTimeout(id); }
 };
 export async function loadStation(cfg, snap) {   // snap: {open, hours, d} from the build's status.json
   const base = { open: snap.open, hours: snap.hours, live: false, age: snap.d ? between(snap.d, clock().d) : 99 };
-  const same = new URL(cfg.home).origin === location.origin;
-  const [home, posts] = await Promise.all([
+  const same = !cfg.page && new URL(cfg.home).origin === location.origin;
+  const [home, posts, page] = await Promise.all([
     same ? get(cfg.home).then(r => r.text()).then(readHome).catch(() => null) : null,
-    get(cfg.posts).then(r => r.json()).then(readPosts).catch(() => null)]);
-  return { base: home || base, posts, ok: !!(home || posts), at: clock().at };
+    get(cfg.posts).then(r => r.json()).then(readPosts).catch(() => null),
+    cfg.page ? get(cfg.page).then(r => r.json()).then(j => readPage(j.content.rendered)).catch(() => null) : null]);
+  return { base: home || base, posts, page, ok: !!(cfg.page ? page : home || posts), at: clock().at };
 }
 
 // ---------------- weather ----------------

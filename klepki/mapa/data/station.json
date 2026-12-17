@@ -9,8 +9,8 @@
       40
     ],
     "tgtP": [
-      70,
-      0
+      52,
+      12
     ],
     "dir": [
       0.62,
@@ -19,7 +19,7 @@
     ],
     "dist": [
       900,
-      1000
+      1060
     ]
   },
   "links": {
@@ -59,6 +59,8 @@
     "rent",
     "nowy",
     "pg",
+    "pp1",
+    "pp2",
     "monte",
     "malinka"
   ],
@@ -69,12 +71,100 @@
   "walk": {
     "pg": [
       [
+        126,
+        272
+      ],
+      [
         137,
-        268
+        269
       ],
       [
         142,
         262
+      ],
+      [
+        150,
+        250
+      ],
+      [
+        160,
+        238
+      ],
+      [
+        164.5,
+        239.2
+      ]
+    ],
+    "pp1": [
+      [
+        88,
+        291
+      ],
+      [
+        99,
+        296
+      ],
+      [
+        110,
+        288.5
+      ],
+      [
+        126,
+        280.5
+      ],
+      [
+        137,
+        274
+      ],
+      [
+        141,
+        266
+      ],
+      [
+        150,
+        250
+      ],
+      [
+        160,
+        238
+      ],
+      [
+        164.5,
+        239.2
+      ]
+    ],
+    "pp2": [
+      [
+        101,
+        326
+      ],
+      [
+        106,
+        318
+      ],
+      [
+        99,
+        303
+      ],
+      [
+        101,
+        294
+      ],
+      [
+        110,
+        288.5
+      ],
+      [
+        126,
+        280.5
+      ],
+      [
+        137,
+        274
+      ],
+      [
+        141,
+        266
       ],
       [
         150,
@@ -100,7 +190,9 @@
     "nowy": "nowy-budynek",
     "topfood": "bar-na-gorze",
     "aid": "ratownik",
-    "wypo": "wypozyczalnia"
+    "wypo": "wypozyczalnia",
+    "pp1": "parking-platny-gorny",
+    "pp2": "parking-platny-dolny"
   },
   "liftKind": {
     "A": {
@@ -230,17 +322,17 @@
           ]
         },
         "pg": {
-          "n": "Parking przy stoku",
-          "k": "Parking · bezpłatny i płatny",
-          "w": "ul. Malinka 27, u podnóża stoku — w Mapach Google „Malinka 27 Parking”",
+          "n": "Parking bezpłatny",
+          "k": "Parking ośrodka · 0 zł",
+          "w": "Po prawej stronie drogi dojazdowej, tuż pod taśmą C. Wzdłuż jego dolnego brzegu idzie się do ścieżki do kasy",
           "rows": [
             [
-              "Bezpłatny",
-              "liczba miejsc ograniczona — najlepiej rano"
+              "Miejsca",
+              "liczba ograniczona, najlepiej rano"
             ],
             [
-              "Płatny",
-              "gdy zabraknie miejsc bezpłatnych"
+              "Gdy jest pełny",
+              "parking płatny po drugiej stronie drogi"
             ],
             [
               "Autokary",
@@ -250,6 +342,36 @@
               "Ski-bus (bezpłatny)",
               "780 590 802",
               "+48780590802"
+            ]
+          ]
+        },
+        "pp1": {
+          "n": "Parking płatny górny",
+          "k": "Parking · płatny",
+          "w": "Po lewej stronie drogi dojazdowej, naprzeciwko bezpłatnego",
+          "rows": [
+            [
+              "Kiedy",
+              "gdy zabraknie miejsc bezpłatnych"
+            ],
+            [
+              "Którędy",
+              "przez drogę, dolnym brzegiem bezpłatnego parkingu"
+            ]
+          ]
+        },
+        "pp2": {
+          "n": "Parking płatny dolny",
+          "k": "Parking · płatny",
+          "w": "Po lewej stronie drogi dojazdowej, pierwszy od ul. Malinka",
+          "rows": [
+            [
+              "Kiedy",
+              "gdy zabraknie miejsc bezpłatnych"
+            ],
+            [
+              "Którędy",
+              "drogą w górę, dalej dolnym brzegiem bezpłatnego parkingu"
             ]
           ]
         },
@@ -478,17 +600,17 @@
           ]
         },
         "pg": {
-          "n": "Паркінг біля схилу",
-          "k": "Паркінг · безкоштовний і платний",
-          "w": "вул. Malinka 27, біля підніжжя схилу — у Google Картах «Malinka 27 Parking»",
+          "n": "Безкоштовний паркінг",
+          "k": "Паркінг станції · 0 zł",
+          "w": "Праворуч від під’їзної дороги, одразу під стрічкою C. Уздовж його нижнього краю йдуть до доріжки до каси",
           "rows": [
             [
-              "Безкоштовний",
-              "місць небагато — краще зранку"
+              "Місця",
+              "їх небагато, краще зранку"
             ],
             [
-              "Платний",
-              "коли безкоштовні місця закінчаться"
+              "Коли повний",
+              "платний паркінг через дорогу"
             ],
             [
               "Автобуси",
@@ -498,6 +620,36 @@
               "Скі-бас (безкоштовно)",
               "780 590 802",
               "+48780590802"
+            ]
+          ]
+        },
+        "pp1": {
+          "n": "Платний паркінг, верхній",
+          "k": "Паркінг · платний",
+          "w": "Ліворуч від під’їзної дороги, навпроти безкоштовного",
+          "rows": [
+            [
+              "Коли",
+              "якщо безкоштовні місця закінчились"
+            ],
+            [
+              "Як іти",
+              "через дорогу, нижнім краєм безкоштовного паркінгу"
+            ]
+          ]
+        },
+        "pp2": {
+          "n": "Платний паркінг, нижній",
+          "k": "Паркінг · платний",
+          "w": "Ліворуч від під’їзної дороги, перший від вул. Malinka",
+          "rows": [
+            [
+              "Коли",
+              "якщо безкоштовні місця закінчились"
+            ],
+            [
+              "Як іти",
+              "дорогою вгору, далі нижнім краєм безкоштовного паркінгу"
             ]
           ]
         },
@@ -726,17 +878,17 @@
           ]
         },
         "pg": {
-          "n": "Car park by the slope",
-          "k": "Parking · free and paid",
-          "w": "ul. Malinka 27, at the foot of the slope — “Malinka 27 Parking” on Google Maps",
+          "n": "Free car park",
+          "k": "The resort’s car park · 0 zł",
+          "w": "On the right of the access road, just below carpet C. Walk along its lower edge to the path to the ticket office",
           "rows": [
             [
-              "Free",
-              "limited spaces — come early"
+              "Spaces",
+              "limited, come early"
             ],
             [
-              "Paid",
-              "when the free spaces are full"
+              "When it is full",
+              "paid car park across the road"
             ],
             [
               "Coaches",
@@ -746,6 +898,36 @@
               "Ski bus (free)",
               "780 590 802",
               "+48780590802"
+            ]
+          ]
+        },
+        "pp1": {
+          "n": "Upper paid car park",
+          "k": "Parking · paid",
+          "w": "On the left of the access road, opposite the free one",
+          "rows": [
+            [
+              "When",
+              "once the free spaces are full"
+            ],
+            [
+              "Way",
+              "across the road, then along the lower edge of the free car park"
+            ]
+          ]
+        },
+        "pp2": {
+          "n": "Lower paid car park",
+          "k": "Parking · paid",
+          "w": "On the left of the access road, the first one from Malinka street",
+          "rows": [
+            [
+              "When",
+              "once the free spaces are full"
+            ],
+            [
+              "Way",
+              "up the road, then along the lower edge of the free car park"
             ]
           ]
         },
@@ -883,5 +1065,27 @@
         }
       }
     }
+  },
+  "parks": [
+    "pg",
+    "pp1",
+    "pp2"
+  ],
+  "tag": {
+    "pg": [
+      "0 zł",
+      "#17803d",
+      "#fff"
+    ],
+    "pp1": [
+      "zł",
+      "#ffc21a",
+      "#1d2127"
+    ],
+    "pp2": [
+      "zł",
+      "#ffc21a",
+      "#1d2127"
+    ]
   }
 }
