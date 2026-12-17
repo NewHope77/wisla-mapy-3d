@@ -1,0 +1,887 @@
+{
+  "id": "klepki",
+  "name": "Klepki",
+  "title": "Klepki — mapa 3D stoku",
+  "desc": "Interaktywna mapa 3D Ośrodka Narciarskiego Klepki w Wiśle-Malince z prawdziwą rzeźbą terenu, lasem, wyciągami i usługami. Dotykasz trasy, wyciągu, kasy lub parkingu, widzisz stan dnia, pogodę, ceny karnetów i drogę z parkingu na stok, zjeżdżasz z wysokości oczu, przełączasz dzień, wieczór i noc. Inaczej: mapa stoku 3D, plan stoku, 3D piste map.",
+  "home": {
+    "tgt": [
+      20,
+      40
+    ],
+    "tgtP": [
+      70,
+      0
+    ],
+    "dir": [
+      0.62,
+      0.62,
+      0.72
+    ],
+    "dist": [
+      900,
+      1000
+    ]
+  },
+  "links": {
+    "skipass": "https://klepki.e-skipass.pl/",
+    "cams": "https://klepki.wisla.pl/kamery/",
+    "site": "https://klepki.wisla.pl/"
+  },
+  "live": {
+    "id": "klepki",
+    "home": "https://klepki.wisla.pl/",
+    "posts": "https://klepki.wisla.pl/wp-json/wp/v2/posts?per_page=12&_fields=date,link,title,content",
+    "groom": [
+      "16:00",
+      "17:00"
+    ],
+    "wx": {
+      "base": [
+        49.6322,
+        18.9261,
+        513
+      ],
+      "top": [
+        49.6361,
+        18.9218,
+        601
+      ]
+    },
+    "tel": "+48 504 102 979"
+  },
+  "svc": [
+    "kasa",
+    "wypo",
+    "wc",
+    "food",
+    "aid",
+    "topfood",
+    "rent",
+    "nowy",
+    "pg",
+    "monte",
+    "malinka"
+  ],
+  "wip": [
+    "nowy"
+  ],
+  "spread": true,
+  "walk": {
+    "pg": [
+      [
+        137,
+        268
+      ],
+      [
+        142,
+        262
+      ],
+      [
+        150,
+        250
+      ],
+      [
+        160,
+        238
+      ],
+      [
+        164.5,
+        239.2
+      ]
+    ]
+  },
+  "poiHash": {
+    "pg": "parking",
+    "rent": "wypozyczalnia-skilife",
+    "food": "bar-wojan",
+    "monte": "willa-monte",
+    "malinka": "willa-malinka",
+    "wc": "toaleta",
+    "nowy": "nowy-budynek",
+    "topfood": "bar-na-gorze",
+    "aid": "ratownik",
+    "wypo": "wypozyczalnia"
+  },
+  "liftKind": {
+    "A": {
+      "pl": "Kolej linowa krzesełkowa, 4-os.",
+      "ua": "Крісельна канатна дорога, 4 місця",
+      "en": "4-seat chairlift"
+    },
+    "B": {
+      "pl": "Wyciąg talerzykowy „duży wyciąg”",
+      "ua": "Бугельний (тарілка), «великий підйомник»",
+      "en": "Platter lift (“big lift”)"
+    },
+    "C": {
+      "pl": "Taśma „mały wyciąg”",
+      "ua": "Стрічка, «малий підйомник»",
+      "en": "Magic carpet (“small lift”)"
+    }
+  },
+  "pisteName": {
+    "1": {
+      "pl": "Trasa główna",
+      "ua": "Головна траса",
+      "en": "Main piste"
+    },
+    "n": {
+      "pl": "Ośla łączka przy taśmie",
+      "ua": "Схил для початківців біля стрічки",
+      "en": "Beginners’ slope by the carpet"
+    }
+  },
+  "endName": {
+    "1": {
+      "pl": "meta przy dolnych stacjach wyciągów",
+      "ua": "фініш біля нижніх станцій підйомників",
+      "en": "finish at the lift base stations"
+    }
+  },
+  "i18n": {
+    "pl": {
+      "sub": "Wisła-Malinka · Beskid Śląski",
+      "where": "Klepki · Wisła",
+      "nightL": "Wieczorem stok jest oświetlony · jazda 17:00–21:00",
+      "stNote": "Godziny i przerwy: komunikaty na klepki.wisla.pl, sprawdzane przy każdym otwarciu mapy. Przerwa na ratrakowanie 16:00–17:00. Pogoda: prognoza MET Norway dla wysokości stoku (model, nie pomiar na stoku), na dziś do końca dnia.",
+      "priceT": "Karnety · cennik ze strony ośrodka",
+      "prices": [
+        [
+          "2 godziny",
+          100,
+          90
+        ],
+        [
+          "3 godziny",
+          110,
+          100
+        ],
+        [
+          "4 godziny",
+          115,
+          105
+        ],
+        [
+          "6 godzin",
+          125,
+          115
+        ],
+        [
+          "Poranny 8:00–10:00",
+          90,
+          0
+        ],
+        [
+          "Wieczorny 17:00–21:00",
+          110,
+          95
+        ],
+        [
+          "Rodzinny 5 h, 2+2",
+          420,
+          0
+        ],
+        [
+          "1 wjazd koleją linową A",
+          15,
+          0
+        ],
+        [
+          "1 wjazd taśmą C",
+          5,
+          0
+        ],
+        [
+          "Turystyczny: wjazd i zjazd",
+          50,
+          0
+        ],
+        [
+          "Wiślański Skipass, cały dzień",
+          175,
+          150
+        ]
+      ],
+      "priceNote": "Ulgowy: do 15 lat i od 65 lat (Wiślański Skipass: do 12 lat i od 65 lat); wieczorny ulgowy: dzieci do 10 lat. Junior do 10 lat: 85 / 95 / 100 / 110 zł za 2 / 3 / 4 / 6 h. Rodzinny 5 h: 2+1 — 320 zł, 2+3 — 520 zł, kolejne dzieci gratis. Talerzyk B: 1 wjazd 15 zł. Kaucja za karnet 10 zł (zwrotna); karnet liczy się od pierwszego odbicia.",
+      "src": "Rzeźba terenu i las: GUGiK, numeryczny model terenu i pokrycia terenu (siatka 1 m). Trasa, wyciągi, budynki i drogi: © OpenStreetMap contributors (ODbL). Długości wyciągów, godziny, cennik, wypożyczalnia, szkoła, noclegi, telefony, kamery i stan sezonu: strona ośrodka klepki.wisla.pl. Pogoda: MET Norway, licencja CC BY 4.0 (model dla wysokości stoku). Przewyższenia i nachylenia policzone z modelu terenu. Toalety, bary, domki i nowy budynek: ewidencja gruntów i ortofotomapa GUGiK 2025, zdjęcia z ośrodka (grudzień 2026) i zdjęcia gości. Wymiary budynku w budowie i przebieg siatek orientacyjne; miejsce kasy w sezonie 2026/27 do potwierdzenia przez ośrodek. Wersja demonstracyjna.",
+      "poi": {
+        "kasa": {
+          "n": "Kasa biletowa",
+          "k": "Bilety i karnety",
+          "w": "Drewniany dom przy ścieżce od parkingu, ostatni przed trzema małymi domkami (wypożyczalnia, ratownik)",
+          "rows": [
+            [
+              "Godziny",
+              "codziennie 8:00–21:00"
+            ],
+            [
+              "Ratrakowanie stoku",
+              "16:00–17:00"
+            ],
+            [
+              "Kaucja za karnet",
+              "10 zł, zwrotna"
+            ],
+            [
+              "Wyciąg",
+              "+48 504 102 979",
+              "+48504102979"
+            ]
+          ]
+        },
+        "pg": {
+          "n": "Parking przy stoku",
+          "k": "Parking · bezpłatny i płatny",
+          "w": "ul. Malinka 27, u podnóża stoku — w Mapach Google „Malinka 27 Parking”",
+          "rows": [
+            [
+              "Bezpłatny",
+              "liczba miejsc ograniczona — najlepiej rano"
+            ],
+            [
+              "Płatny",
+              "gdy zabraknie miejsc bezpłatnych"
+            ],
+            [
+              "Autokary",
+              "są miejsca"
+            ],
+            [
+              "Ski-bus (bezpłatny)",
+              "780 590 802",
+              "+48780590802"
+            ]
+          ]
+        },
+        "rent": {
+          "n": "Wypożyczalnia SkiLife",
+          "k": "Wypożyczalnia sprzętu",
+          "w": "Piętrowy drewniany domek między parkingiem a taśmą C",
+          "rows": []
+        },
+        "food": {
+          "n": "Bar Wojan",
+          "k": "Gofry · naleśniki · zapiekanki · pierogi",
+          "w": "Długi drewniany budynek z tarasem przy ścieżce, przed toaletami, z widokiem na dolne stacje",
+          "rows": [
+            [
+              "Ceny",
+              "20–40 zł za osobę (Mapy Google)"
+            ]
+          ]
+        },
+        "monte": {
+          "n": "Willa Monte",
+          "k": "Noclegi · poleca ośrodek",
+          "w": "Przy wyciągach, ok. 100 m nad dolną stacją",
+          "rows": [
+            [
+              "Telefon",
+              "+48 696 432 627",
+              "+48696432627"
+            ],
+            [
+              "Strona",
+              "willamonte.pl"
+            ]
+          ]
+        },
+        "malinka": {
+          "n": "Willa Malinka",
+          "k": "Noclegi · poleca ośrodek",
+          "w": "Obok oślej łączki i taśmy C",
+          "rows": [
+            [
+              "Telefon",
+              "+48 513 665 585",
+              "+48513665585"
+            ]
+          ]
+        },
+        "wc": {
+          "n": "Toalety",
+          "k": "WC przy stoku",
+          "w": "Drewniany budynek przy ścieżce, zaraz za barem. Wejścia po rampie od strony stoku",
+          "rows": [
+            [
+              "Opłata",
+              "3 zł (zima 2025/26, według gości)"
+            ],
+            [
+              "Z parkingu",
+              "ok. 2 minuty ścieżką"
+            ]
+          ]
+        },
+        "nowy": {
+          "n": "Nowa wypożyczalnia i przebieralnia",
+          "k": "W budowie · jeszcze zamknięta",
+          "w": "Nowy budynek przy ścieżce, zaraz za toaletami",
+          "rows": [
+            [
+              "Stan",
+              "w budowie (grudzień 2026)"
+            ],
+            [
+              "Do czasu otwarcia",
+              "domek między kasą a ratownikiem"
+            ]
+          ]
+        },
+        "topfood": {
+          "n": "Bar na górze",
+          "k": "Ciepłe napoje · taras z widokiem",
+          "w": "Okrągły domek z zielonym dachem przy górnej stacji kolei A",
+          "rows": [
+            [
+              "Toalety",
+              "na górze nie ma — są na dole, za barem Wojan"
+            ]
+          ]
+        },
+        "aid": {
+          "n": "Ratownik",
+          "k": "Pierwsza pomoc na stoku",
+          "w": "Środkowy z trzech małych domków przy ścieżce, zaraz za wypożyczalnią, naprzeciw kolei krzesełkowej A",
+          "rows": [
+            [
+              "GOPR",
+              "985 · 601 100 300",
+              "601100300"
+            ],
+            [
+              "Numer alarmowy",
+              "112",
+              "112"
+            ]
+          ]
+        },
+        "wypo": {
+          "n": "Wypożyczalnia i przebieralnia",
+          "k": "Czynna · narty, snowboard, szkoła JAR-SKI",
+          "w": "Mały drewniany domek przy ścieżce, między kasą a ratownikiem. Działa tu do otwarcia nowego budynku",
+          "rows": [
+            [
+              "Komplet nart: 2 h / cały dzień",
+              "40 / 55 zł"
+            ],
+            [
+              "Komplet snowboard: 2 h / cały dzień",
+              "40 / 55 zł"
+            ],
+            [
+              "Lekcja indywidualna 1 h",
+              "140 zł + karnet"
+            ],
+            [
+              "Szkoła JAR-SKI",
+              "+48 502 311 306",
+              "+48502311306"
+            ],
+            [
+              "Szkoła JAR-SKI",
+              "+48 508 328 521",
+              "+48508328521"
+            ]
+          ]
+        }
+      }
+    },
+    "ua": {
+      "sub": "Вісла-Малінка · Сілезькі Бескиди",
+      "where": "Клепки · Вісла",
+      "nightL": "Увечері схил освітлений · катання 17:00–21:00",
+      "stNote": "Години й перерви: оголошення на klepki.wisla.pl, карта перевіряє їх при кожному відкритті. Перерва на ратрак 16:00–17:00. Погода: прогноз MET Norway для висоти схилу (модель, не вимірювання на схилі), на сьогодні до кінця дня.",
+      "priceT": "Абонементи · ціни з сайту станції",
+      "prices": [
+        [
+          "2 години",
+          100,
+          90
+        ],
+        [
+          "3 години",
+          110,
+          100
+        ],
+        [
+          "4 години",
+          115,
+          105
+        ],
+        [
+          "6 годин",
+          125,
+          115
+        ],
+        [
+          "Ранковий 8:00–10:00",
+          90,
+          0
+        ],
+        [
+          "Вечірній 17:00–21:00",
+          110,
+          95
+        ],
+        [
+          "Сімейний 5 год, 2+2",
+          420,
+          0
+        ],
+        [
+          "1 підйом канатною дорогою A",
+          15,
+          0
+        ],
+        [
+          "1 підйом стрічкою C",
+          5,
+          0
+        ],
+        [
+          "Туристичний: вгору й униз",
+          50,
+          0
+        ],
+        [
+          "Wiślański Skipass, увесь день",
+          175,
+          150
+        ]
+      ],
+      "priceNote": "Пільговий: до 15 років і від 65 років (Wiślański Skipass: до 12 років і від 65); вечірній пільговий — діти до 10 років. Junior до 10 років: 85 / 95 / 100 / 110 zł за 2 / 3 / 4 / 6 год. Сімейний 5 год: 2+1 — 320 zł, 2+3 — 520 zł, наступні діти безкоштовно. Тарілка B: 1 підйом 15 zł. Застава за картку 10 zł (повертається); час рахується від першого проходу.",
+      "src": "Рельєф і ліс: GUGiK, цифрова модель рельєфу та поверхні (сітка 1 м). Траса, підйомники, будинки й дороги: © OpenStreetMap contributors (ODbL). Довжини підйомників, години, ціни, прокат, школа, житло, телефони, камери й стан сезону: сайт станції klepki.wisla.pl. Погода: MET Norway, ліцензія CC BY 4.0 (модель для висоти схилу). Перепад і крутизна пораховані з моделі рельєфу. Туалети, бари, будиночки й нова будівля: кадастр і ортофото GUGiK 2025, фото зі станції (грудень 2026) і фото гостей. Розміри будівлі, що зводиться, і лінії сіток орієнтовні; місце каси в сезоні 2026/27 має підтвердити станція. Демоверсія.",
+      "poi": {
+        "kasa": {
+          "n": "Каса",
+          "k": "Квитки й абонементи",
+          "w": "Дерев’яний будинок біля доріжки від паркінгу, останній перед трьома маленькими будиночками (прокат, рятувальник)",
+          "rows": [
+            [
+              "Години",
+              "щодня 8:00–21:00"
+            ],
+            [
+              "Ратрак на схилі",
+              "16:00–17:00"
+            ],
+            [
+              "Застава за картку",
+              "10 zł, повертається"
+            ],
+            [
+              "Підйомник",
+              "+48 504 102 979",
+              "+48504102979"
+            ]
+          ]
+        },
+        "pg": {
+          "n": "Паркінг біля схилу",
+          "k": "Паркінг · безкоштовний і платний",
+          "w": "вул. Malinka 27, біля підніжжя схилу — у Google Картах «Malinka 27 Parking»",
+          "rows": [
+            [
+              "Безкоштовний",
+              "місць небагато — краще зранку"
+            ],
+            [
+              "Платний",
+              "коли безкоштовні місця закінчаться"
+            ],
+            [
+              "Автобуси",
+              "є місця"
+            ],
+            [
+              "Скі-бас (безкоштовно)",
+              "780 590 802",
+              "+48780590802"
+            ]
+          ]
+        },
+        "rent": {
+          "n": "Прокат SkiLife",
+          "k": "Прокат спорядження",
+          "w": "Двоповерховий дерев’яний будиночок між паркінгом і стрічкою C",
+          "rows": []
+        },
+        "food": {
+          "n": "Bar Wojan",
+          "k": "Вафлі · млинці · запіканки · пироги",
+          "w": "Довга дерев’яна будівля з терасою біля доріжки, перед туалетами, з видом на нижні станції",
+          "rows": [
+            [
+              "Ціни",
+              "20–40 zł з людини (Google Карти)"
+            ]
+          ]
+        },
+        "monte": {
+          "n": "Willa Monte",
+          "k": "Житло · радить станція",
+          "w": "Біля підйомників, ≈100 м вище нижньої станції",
+          "rows": [
+            [
+              "Телефон",
+              "+48 696 432 627",
+              "+48696432627"
+            ],
+            [
+              "Сайт",
+              "willamonte.pl"
+            ]
+          ]
+        },
+        "malinka": {
+          "n": "Willa Malinka",
+          "k": "Житло · радить станція",
+          "w": "Поруч зі схилом для початківців і стрічкою C",
+          "rows": [
+            [
+              "Телефон",
+              "+48 513 665 585",
+              "+48513665585"
+            ]
+          ]
+        },
+        "wc": {
+          "n": "Туалети",
+          "k": "WC біля схилу",
+          "w": "Дерев’яна будівля біля доріжки, одразу за баром. Входи пандусом з боку схилу",
+          "rows": [
+            [
+              "Оплата",
+              "3 zł (зима 2025/26, за словами гостей)"
+            ],
+            [
+              "Від паркінгу",
+              "≈ 2 хвилини доріжкою"
+            ]
+          ]
+        },
+        "nowy": {
+          "n": "Новий прокат і перевдягальня",
+          "k": "Будується · ще зачинено",
+          "w": "Нова будівля біля доріжки, одразу за туалетами",
+          "rows": [
+            [
+              "Стан",
+              "будується (грудень 2026)"
+            ],
+            [
+              "До відкриття",
+              "будиночок між касою і рятувальником"
+            ]
+          ]
+        },
+        "topfood": {
+          "n": "Бар на вершині",
+          "k": "Гарячі напої · тераса з краєвидом",
+          "w": "Круглий будиночок із зеленим дахом біля верхньої станції підйомника A",
+          "rows": [
+            [
+              "Туалети",
+              "нагорі нема — є внизу, за баром Wojan"
+            ]
+          ]
+        },
+        "aid": {
+          "n": "Рятувальник",
+          "k": "Перша допомога на схилі",
+          "w": "Середній із трьох маленьких будиночків біля доріжки, одразу за прокатом, навпроти крісельного підйомника A",
+          "rows": [
+            [
+              "GOPR",
+              "985 · 601 100 300",
+              "601100300"
+            ],
+            [
+              "Екстрений номер",
+              "112",
+              "112"
+            ]
+          ]
+        },
+        "wypo": {
+          "n": "Прокат і перевдягальня",
+          "k": "Працює · лижі, сноуборд, школа JAR-SKI",
+          "w": "Маленький дерев’яний будиночок біля доріжки, між касою і рятувальником. Працює тут до відкриття нової будівлі",
+          "rows": [
+            [
+              "Комплект лиж: 2 год / увесь день",
+              "40 / 55 zł"
+            ],
+            [
+              "Комплект сноуборду: 2 год / увесь день",
+              "40 / 55 zł"
+            ],
+            [
+              "Індивідуальне заняття 1 год",
+              "140 zł + абонемент"
+            ],
+            [
+              "Школа JAR-SKI",
+              "+48 502 311 306",
+              "+48502311306"
+            ],
+            [
+              "Школа JAR-SKI",
+              "+48 508 328 521",
+              "+48508328521"
+            ]
+          ]
+        }
+      }
+    },
+    "en": {
+      "sub": "Wisła-Malinka · Silesian Beskids",
+      "where": "Klepki · Wisła",
+      "nightL": "In the evening the slope is floodlit · skiing 17:00–21:00",
+      "stNote": "Hours and breaks: notices on klepki.wisla.pl, checked each time the map opens. Grooming break 16:00–17:00. Weather: MET Norway forecast for the slope’s altitude (a model, not a measurement on the slope); today’s until the end of the day.",
+      "priceT": "Passes · prices from the station’s site",
+      "prices": [
+        [
+          "2 hours",
+          100,
+          90
+        ],
+        [
+          "3 hours",
+          110,
+          100
+        ],
+        [
+          "4 hours",
+          115,
+          105
+        ],
+        [
+          "6 hours",
+          125,
+          115
+        ],
+        [
+          "Morning 8:00–10:00",
+          90,
+          0
+        ],
+        [
+          "Evening 17:00–21:00",
+          110,
+          95
+        ],
+        [
+          "Family 5 h, 2+2",
+          420,
+          0
+        ],
+        [
+          "1 ride on chairlift A",
+          15,
+          0
+        ],
+        [
+          "1 ride on carpet C",
+          5,
+          0
+        ],
+        [
+          "Sightseeing: up and down",
+          50,
+          0
+        ],
+        [
+          "Wiślański Skipass, full day",
+          175,
+          150
+        ]
+      ],
+      "priceNote": "Reduced: under 15 and 65+ (Wiślański Skipass: under 12 and 65+); reduced evening pass: children under 10. Junior under 10: 85 / 95 / 100 / 110 zł for 2 / 3 / 4 / 6 h. Family 5 h: 2+1 — 320 zł, 2+3 — 520 zł, further children free. Platter B: 1 ride 15 zł. Card deposit 10 zł (refundable); time counts from the first gate.",
+      "src": "Terrain and forest: GUGiK, digital terrain and surface models (1 m grid). Piste, lifts, buildings and roads: © OpenStreetMap contributors (ODbL). Lift lengths, opening hours, prices, rental, ski school, lodging, phone numbers, cameras and season status: the station’s site klepki.wisla.pl. Weather: MET Norway, CC BY 4.0 licence (model for the slope’s altitude). Drop and gradients computed from the terrain model. Toilets, bars, huts and the new building: GUGiK cadastre and 2025 orthophoto, photos from the station (December 2026) and guests’ photos. The size of the building under construction and the lines of the nets are approximate; the ticket office’s place in season 2026/27 is to be confirmed by the station. Demo version.",
+      "poi": {
+        "kasa": {
+          "n": "Ticket office",
+          "k": "Tickets and passes",
+          "w": "Timber house on the path from the car park, the last one before the three small huts (rental, rescuer)",
+          "rows": [
+            [
+              "Hours",
+              "daily 8:00–21:00"
+            ],
+            [
+              "Slope grooming",
+              "16:00–17:00"
+            ],
+            [
+              "Card deposit",
+              "10 zł, refundable"
+            ],
+            [
+              "Lift",
+              "+48 504 102 979",
+              "+48504102979"
+            ]
+          ]
+        },
+        "pg": {
+          "n": "Car park by the slope",
+          "k": "Parking · free and paid",
+          "w": "ul. Malinka 27, at the foot of the slope — “Malinka 27 Parking” on Google Maps",
+          "rows": [
+            [
+              "Free",
+              "limited spaces — come early"
+            ],
+            [
+              "Paid",
+              "when the free spaces are full"
+            ],
+            [
+              "Coaches",
+              "spaces available"
+            ],
+            [
+              "Ski bus (free)",
+              "780 590 802",
+              "+48780590802"
+            ]
+          ]
+        },
+        "rent": {
+          "n": "SkiLife rental",
+          "k": "Gear rental",
+          "w": "Two-storey timber hut between the car park and carpet C",
+          "rows": []
+        },
+        "food": {
+          "n": "Bar Wojan",
+          "k": "Waffles · pancakes · zapiekanki · pierogi",
+          "w": "Long timber building with a terrace on the path, before the toilets, looking out on the base stations",
+          "rows": [
+            [
+              "Prices",
+              "20–40 zł per person (Google Maps)"
+            ]
+          ]
+        },
+        "monte": {
+          "n": "Willa Monte",
+          "k": "Lodging · recommended by the station",
+          "w": "By the lifts, about 100 m above the base station",
+          "rows": [
+            [
+              "Phone",
+              "+48 696 432 627",
+              "+48696432627"
+            ],
+            [
+              "Website",
+              "willamonte.pl"
+            ]
+          ]
+        },
+        "malinka": {
+          "n": "Willa Malinka",
+          "k": "Lodging · recommended by the station",
+          "w": "Next to the beginners’ slope and carpet C",
+          "rows": [
+            [
+              "Phone",
+              "+48 513 665 585",
+              "+48513665585"
+            ]
+          ]
+        },
+        "wc": {
+          "n": "Toilets",
+          "k": "WC by the slope",
+          "w": "Timber building on the path, just past the bar. Entrances up a ramp on the slope side",
+          "rows": [
+            [
+              "Fee",
+              "3 zł (winter 2025/26, according to guests)"
+            ],
+            [
+              "From the car park",
+              "about 2 minutes along the path"
+            ]
+          ]
+        },
+        "nowy": {
+          "n": "New rental & changing rooms",
+          "k": "Under construction · not open yet",
+          "w": "New building on the path, just past the toilets",
+          "rows": [
+            [
+              "Status",
+              "under construction (December 2026)"
+            ],
+            [
+              "Until it opens",
+              "hut between the ticket office and the rescuer"
+            ]
+          ]
+        },
+        "topfood": {
+          "n": "Bar at the top",
+          "k": "Hot drinks · terrace with a view",
+          "w": "Round hut with a green roof by the top station of chairlift A",
+          "rows": [
+            [
+              "Toilets",
+              "none at the top — they are at the bottom, past Bar Wojan"
+            ]
+          ]
+        },
+        "aid": {
+          "n": "First aid",
+          "k": "Slope rescuer",
+          "w": "The middle one of three small huts on the path, just past the rental, opposite chairlift A",
+          "rows": [
+            [
+              "GOPR",
+              "985 · 601 100 300",
+              "601100300"
+            ],
+            [
+              "Emergency",
+              "112",
+              "112"
+            ]
+          ]
+        },
+        "wypo": {
+          "n": "Rental & changing room",
+          "k": "Open · skis, snowboards, JAR-SKI school",
+          "w": "Small timber hut on the path, between the ticket office and the rescuer. It works here until the new building opens",
+          "rows": [
+            [
+              "Ski set: 2 h / full day",
+              "40 / 55 zł"
+            ],
+            [
+              "Snowboard set: 2 h / full day",
+              "40 / 55 zł"
+            ],
+            [
+              "Private lesson 1 h",
+              "140 zł + pass"
+            ],
+            [
+              "JAR-SKI school",
+              "+48 502 311 306",
+              "+48502311306"
+            ],
+            [
+              "JAR-SKI school",
+              "+48 508 328 521",
+              "+48508328521"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
